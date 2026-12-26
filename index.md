@@ -106,9 +106,10 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
 <i>Key Skills: QGIS, Copilot, Excel</i>
 
 <div style="text-align: justify">
-<b>Two-stream CNNs</b> for <b>video action recognition</b> using Stacked Optical Flows, implemented in <b>Keras</b>, on HMDB-51 dataset.
-<br> 
-We used an atchitecture based on two indipendent recognition streams (spatial and temporal), which are then combined by late fusion. Both the spatial and temporal streams consist of Convolutional Neural Networks (CNNs), the former based on a <b>finetuned ResNet-50</b> and the latter on a CNN which takes stacked <b>Optical Flows</b> as input.
+<p>Using publicly available water-quality datasets from Uisce Éireann and the Environmental Protection Agency, I looked at local drinking-water quality across Riverfall's schemes.</p>
+<br>
+   
+<p>I went to the a href="https://www.water.ie/open-data">Open Data</a> section of Uisce Éireann's (Irish Water) web site and downloaded a PDF of their Q1 2026 Public Water Supply Zone Information (see raw data <a href="https://water.widen.net/view/pdf/use17tawmb/Q1-2026-Public-Water-Supply-Zone-Information.xlsx?u=oephrt">here</a>). I used Copilot to cross-check this against a list Riverfall Housing Schemes to obtain the relevant Water Supply Zones only.</p>
 </div>
 <br>
 <center><img src="images/HMDBcopertina.png"/></center>
