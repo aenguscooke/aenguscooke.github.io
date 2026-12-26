@@ -20,7 +20,7 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes: 
 ---
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants in Arrears
 
-_Key Skills: QGIS, Excel, Copilot
+<i>Key Skills: QGIS, Excel, Copilot</i>
 
 <div style="text-align: justify">
 <p>Rent arrears and tenant vulnerability can be closely connected. Riverfall's Tenancy Sustainment function supports tenants who are at risk of homelessness or tenancy breakdown.</p>
@@ -31,7 +31,6 @@ _Key Skills: QGIS, Excel, Copilot
 
 <p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a> as a GEOSON file, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged (Riverfall schemes are in green):</p></div> <br>
 
-</div>
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
 </a></center>
