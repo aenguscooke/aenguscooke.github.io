@@ -32,6 +32,7 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 <p>Pobal was established in 1992 by the Irish Government to support communities and local agencies in their work to achieve social inclusion and support community development. The Pobal HP Deprivation Index (which can be download as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
 <p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a> as a GEOSON file, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged (Riverfall schemes are in green):</p></div>
+<br>
 
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
@@ -39,40 +40,8 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 <br>
 
 <p>I used Copilot to generate arrears data for Riverfall tenant households. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
+<br>
 
-<style>
-  .data-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    line-height: 1.6;
-  }
-
-  .data-table th,
-  .data-table td {
-    padding: 14px 18px;
-    border: 1px solid #ddd;
-    text-align: left;
-    vertical-align: top;
-  }
-
-  .data-table th {
-    background-color: #263b4a;
-    color: white;
-    font-weight: 600;
-  }
-
-  .data-table tr:nth-child(even) {
-    background-color: #f5f7f8;
-  }
-
-  .data-table td:first-child {
-    font-weight: 600;
-    width: 28%;
-    color: #263b4a;
-  }
-</style>
 
 <table class="data-table">
   <thead>
