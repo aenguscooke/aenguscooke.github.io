@@ -94,7 +94,7 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
    <img src="images/Cherry-Orchard-Schemes.png" alt="Dublin Map" width="500">
 </a></center><br>
 
-<p>Similarly, if we look at our scheme in Drimnagh we can observe tenants in arrears in one housing estate:</p>  
+<p>Similarly, if we look at our scheme in Drimnagh we can observe multiple tenants are in arrears:</p>  
 <center><a href="images/Drimnagh-Scheme.png" target="_blank">
    <img src="images/Drimnagh-Scheme.png" alt="Dublin Map" width="500">
 </a></center><br>
