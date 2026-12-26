@@ -39,7 +39,6 @@ _Key Skills: Python (PyTorch, scikit-learn), Visual Encoding Model, Image-fMRI E
 <p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a> as a GEOSON file, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged:</p></div> <br>
 
 </div>
-<br>
 <center><a href="images/DCCMap.png" target="_blank">
    <img src="images/DCCMap.png" alt="Dublin Map" width="500">
 </a></center>
