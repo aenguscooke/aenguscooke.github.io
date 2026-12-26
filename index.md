@@ -4,7 +4,7 @@
 ## Introduction
 
 <div style="text-align: justify">
-This portfolio uses simulated data built around a fictional AHB called Riverfall Approved Housing Body to test hyptotheses. Property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information has been generated randomly with AI. Riverfall has 678 properties divided between 21 housing and apartments schemes and 31 one-off single property schemes. These properties are dispersed throughout the Dublin City Council area in almost equal split between houses and apartments.<p></p>
+This portfolio uses simulated data created for a fictional AHB called Riverfall Approved Housing Body in order to test various hyptotheses. Property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information have been generated randomly with AI. Riverfall has 678 properties divided between 21 housing and apartments schemes and 31 one-off single property schemes. These properties are dispersed throughout the Dublin City Council area in almost equal split between houses and apartments.<p></p>
 
 The dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>. 
 
