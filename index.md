@@ -39,7 +39,7 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 </a></center>
 <br>
 
-<p>The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
+<br><p>Next we will correlate the Index with tenant arrears. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
 <br>
 
 <table class="data-table">
