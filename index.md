@@ -39,10 +39,8 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 </a></center>
 <br>
 
-<br>
 <p>The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
 <br>
-
 
 <table class="data-table">
   <thead>
@@ -96,10 +94,12 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
    <img src="images/Cherry-Orchard-Schemes.png" alt="Dublin Map" width="500">
 </a></center><br>
 
-<p>Similarly, if we look at our scheme in Drimnagh we see many indebted tenants in one area:</p>  
+<p>Similarly, if we look at our scheme in Drimnagh we see many indebted tenants in one housing estate:</p>  
 <center><a href="images/Drimnagh-Scheme.png" target="_blank">
    <img src="images/Drimnagh-Scheme.png" alt="Dublin Map" width="500">
 </a></center><br>
+
+
 ---
 ### Video Classification: Human Action Recognition on HMDB-51 Dataset
 
