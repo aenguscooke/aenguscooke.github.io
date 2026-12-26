@@ -88,7 +88,7 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
    <img src="images/Pobal-Arrears.png" alt="Dublin Map" width="500">
 </a></center><br>
 
-<p>At a glance, we can observe that some of Riverfall's tenants are in high arrears within Disadvantaged areas.</p>
+<p>At a glance, we can observe that some of Riverfall's tenants, living within Disadvantaged areas, are in high arrears.</p>
 <p>If we zoom in on our two schemes in Cherry Orchard, we can observe multiple tenants in high arrears, moderate arrears and low arrears:</p>
 <center><a href="images/Cherry-Orchard-Schemes.png" target="_blank">
    <img src="images/Cherry-Orchard-Schemes.png" alt="Dublin Map" width="500">
