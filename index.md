@@ -12,7 +12,8 @@ I used QGIS to create a map with coordinates of Riverfall's housing schemes: <br
 
 </div>
 <br>
-<center><img src="images/DCCMap.png"/></center>
+<center><img src="images/DCCMap.png"/>
+</a></center>
 <br>
 
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants
