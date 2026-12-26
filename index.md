@@ -30,11 +30,11 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes: 
 _Key Skills: Python (PyTorch, scikit-learn), Visual Encoding Model, Image-fMRI Encoding, Computational Neuroscience, Artificial Vision_
 
 <div style="text-align: justify">
-During a <b>research internship</b> at the <b>Imaging and Vision Laboratory</b> at the <b>University of Milano-Bicocca</b> I worked on my <b>master's thesis</b> “Deep Neural Encoding Models of the Human Visual Cortex to Predict fMRI Responses to Natural Visual Scenes”, which I developed by competing in the "<b>Algonauts Project 2023 Challenge</b>: How the
-Human Brain Makes Sense of Natural Scenes", exploring the interdisciplinary research related to one of the unsolved problems in both neuroscience and artificial intelligence: the ability to perceive and understand complex natural scenes.
-<br>
-The main objective of the thesis was to develop a comprehensive <b>voxel-based and subject-specific image-fMRI neural encoding model of the human visual cortex based on Deep Neural Networks (DNNs) and transfer learning</b> for the prediction of local neural blood oxygen level-dependent (BOLD) functional magnetic resonance imaging (fMRI) responses to complex visual stimuli.
-The results of my study are collected in my <b>Master's thesis</b>: <a href="https://drive.google.com/file/d/1hf3gs0VAdlfDIobfEtqeOhS8HHD0UfpI/view?usp=sharing">“Deep Neural Encoding Models of the Human Visual Cortex to Predict fMRI Responses to Natural Visual Scenes”</a> <br>
+<p>Rent arrears and tenant vulnerability can be closely connected. Riverfall's Tenancy Sustainment function supports tenants who are at risk of homelessness or tenancy breakdown. For this project I am examining the correlation between the Pobal HP (Haase–Pratschke) Deprivation Index and our tenants' household arrears figures in order to identify potentially vulnerable tenants. Riverfall's identification of vulnerable tenants is not data-driven as such, as we take a person-centred approach, relying on the discernment and judgement of our Tenancy Sustainment Officer. However data analysis can be helpful and illustrative in identifying patterns of vulnerability and highlighting areas to investigate.</p>
+   
+<p>Pobal was established in 1992 by the Irish Government to support communities and local agencies in their work to achieve social inclusion and support community development. The Pobal HP Deprivation Index uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage. These include educational attainment, employment status and the numbers living in individual households. Almost 19,000 small areas (50-200 households) were indexed leading to the development of a detailed map of the relative affluence and disadvantage.</p>
+
+<p>I have imported Pobal's 2022 Deprivation Index map dataset, which is available to download on Pobal Maps as a GEOSON file, into QGIS to get a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged. Riverfall's housing schemes are represented by green diamond markers:</p></div> <br>
 
 </div>
 <br>
