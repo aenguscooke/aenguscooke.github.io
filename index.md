@@ -94,14 +94,14 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
    <img src="images/Cherry-Orchard-Schemes.png" alt="Dublin Map" width="500">
 </a></center><br>
 
-<p>Similarly, if we look at our scheme in Drimnagh we see many indebted tenants in one housing estate:</p>  
+<p>Similarly, if we look at our scheme in Drimnagh we can observe tenants in arrears in one housing estate:</p>  
 <center><a href="images/Drimnagh-Scheme.png" target="_blank">
    <img src="images/Drimnagh-Scheme.png" alt="Dublin Map" width="500">
 </a></center><br>
 
 
 ---
-### Video Classification: Human Action Recognition on HMDB-51 Dataset
+## Water Quality Safety Monitoring
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/giocoal/hmdb51-two-stream-action-recognition)
 [![Open PDF](https://img.shields.io/badge/PDF-View%20Slides%20PDF-red?logo=adobe-acrobat-reader)](https://github.com/giocoal/hmdb51-two-stream-action-recognition/blob/main/Report/Deep%20Learning%20-%20Video%20Action%20Recognition.pdf)
