@@ -36,7 +36,7 @@ _Key Skills: Python (PyTorch, scikit-learn), Visual Encoding Model, Image-fMRI E
    
 <p>Pobal was established in 1992 by the Irish Government to support communities and local agencies in their work to achieve social inclusion and support community development. The Pobal HP Deprivation Index (which can be download as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
-<p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a> as a GEOSON file, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged:</p></div> <br>
+<p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a> as a GEOSON file, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged (Riverfall schemes are in green):</p></div> <br>
 
 </div>
 <center><a href="images/Pobal-Depriv.png" target="_blank">
