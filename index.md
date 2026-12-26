@@ -8,9 +8,9 @@
    
 <p>Riverfall has 678 properties divided between 21 housing and apartment schemes and 31 one-off housing and apartment schemes. These properties are dispersed throughout the Dublin City Council area in an almost equal split between houses and apartments.</p>
 
-The CSV dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>. 
+<p>The CSV dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>.</p>
 
-I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
+<p>I used QGIS to create a map showing coordinates of Riverfall's housing schemes:</p>
 
 </div>
 <br>
@@ -70,11 +70,14 @@ In QGIS, I created a map layer of arrears data to our map of the Pobal Deprivati
 <div style="text-align: justify">
 <p>Using publicly available datasets from Uisce Éireann and the Environmental Protection Agency, it is possible to examine water quality across Riverfall's schemes.</p>
    
-<p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants.</p>
+<p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants.</p>
 </div>
 <br>
 
-<center><img src="images/.png"/></center>
+Our five DCC Water Supply Zones have different borders from the DCC Committee Area Boundaries featured in the maps we've been looking at above:
+<center><a href="images/DCC-WSZ.png" target="_blank">
+   <img src="images/DCC-WSZ.png" alt="Dublin Map" width="500">
+</a></center>
 <br>
 
 ---
