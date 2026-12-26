@@ -65,7 +65,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <i>Key Skills: QGIS, Copilot, Excel</i>
 
 <div style="text-align: justify">
-<p>Using publicly available datasets from Uisce Éireann (Irish Water) and the Environmental Protection Agency, it is possible to examine water quality across Riverfall's schemes.</p>
+<p>Using publicly available datasets from Uisce Éireann (Irish Water) and the Environmental Protection Agency, it is possible to examine drinking water quality across Riverfall's schemes.</p>
    
 <p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants.</p>
 </div>
