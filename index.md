@@ -22,7 +22,7 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 ---
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants in Arrears
 
-<i>Key Skills: QGIS, Excel, Copilot</i>
+<i>Key Skills: QGIS, Copilot, Excel</i>
 
 <div style="text-align: justify">
 <p>Rent arrears and tenant vulnerability can be closely connected. Riverfall's Tenancy Sustainment function supports tenants who are at risk of homelessness or tenancy breakdown.</p>
@@ -101,12 +101,9 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
 
 
 ---
-## Water Quality Safety Monitoring
+## Water Quality and Safety Monitoring
 
-[![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/giocoal/hmdb51-two-stream-action-recognition)
-[![Open PDF](https://img.shields.io/badge/PDF-View%20Slides%20PDF-red?logo=adobe-acrobat-reader)](https://github.com/giocoal/hmdb51-two-stream-action-recognition/blob/main/Report/Deep%20Learning%20-%20Video%20Action%20Recognition.pdf)
-
-_Key Skills: Python (Keras, OpenCV), Two-stream CNNs, Human Video Action Recognition, Image Processing_
+<i>Key Skills: QGIS, Copilot, Excel</i>
 
 <div style="text-align: justify">
 <b>Two-stream CNNs</b> for <b>video action recognition</b> using Stacked Optical Flows, implemented in <b>Keras</b>, on HMDB-51 dataset.
