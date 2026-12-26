@@ -4,8 +4,14 @@
 ## Introduction
 
 <div style="text-align: justify">
-This portfolio uses simulated data built around a fictional AHB called Riverfall Approved Housing Body in order to test hyptotheses. Property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information has been generated randomly with AI.
-  ITForge is an <b>end-to-end</b>, <b>AI-driven pipeline</b> developed to support hit-to-lead workflows through <b>generative fragment growing</b>. ITForge integrates and optimizes multiple open-source frameworks to address significant <b>Structure-Based De Novo Drug Design</b> limitations. The pipeline combines a generative workflow based on the <b>scaffold decoration</b> model <b>LibINVENT</b>, <b>pre-trained on the ChEMBL</b> database and optimized via <b>Reinforcement Learning (RL)</b>, with a comprehensive post-processing module designed to <b>progressively filter and rank compounds</b> using increasingly accurate scoring stages. <br>
+This portfolio uses simulated data built around a fictional AHB called Riverfall Approved Housing Body to test hyptotheses. Property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information has been generated randomly with AI.
+  
+Riverfall has 678 properties divided between 21 housing and apartments schemes and 31 one-off single property schemes. These properties are dispersed throughout the Dublin City Council area in almost equal split between houses and apartments.
+
+The dataset for Riverfall's property schemes can be downloaded here:
+
+
+  
 ITForge provides a flexible, scalable, and open-source solution for AI-driven drug design, integrating generative modeling, multi-objective optimization, and rigorous post-processing to prioritize high-quality candidate molecules for experimental validation. <br>
 
 </div>
