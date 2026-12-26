@@ -85,7 +85,7 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
   </tbody>
 </table><br>
 
-In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation Index for DCC:
+In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation Index for our DCC schemes:
 <center><a href="images/Pobal-Arrears.png" target="_blank">
    <img src="images/Pobal-Arrears.png" alt="Dublin Map" width="500">
 </a></center><br>
