@@ -12,8 +12,8 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes: 
 
 </div>
 <br>
-<center><a href="images/DCCMap.png" target="_blank">
-   <img src="images/DCCMap.png" alt="Dublin Map" width="500">
+<center><a href="images/Pobal-Depriv.png" target="_blank">
+   <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
 </a></center>
 <br>
 
