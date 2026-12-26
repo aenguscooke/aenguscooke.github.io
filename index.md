@@ -4,7 +4,7 @@
 ## Introduction
 
 <div style="text-align: justify">
-<p>This portfolio uses simulated data created for a fictional AHB called Riverfall Approved Housing Body in order to test various hyptotheses. I used Copilot AI to randomly generate property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information.</p>
+<p>This portfolio uses simulated data created for a fictional AHB called Riverfall Approved Housing Body in order to test various hyptotheses. I used AI (Copilot) to randomly generate property addresses, housing schemes, longitude and latitude coordinates, arrears figures and other information.</p>
    
 <p>Riverfall has 678 properties divided between 21 housing and apartment schemes and 31 one-off housing and apartment schemes. These properties are dispersed throughout the Dublin City Council area in an almost equal split between houses and apartments.</p>
 
@@ -16,8 +16,8 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 <br>
 <center><a href="images/DCCMap.png" target="_blank">
    <img src="images/DCCMap.png" alt="Dublin Map" width="500">
-</a></center>
-<br>
+</a></center><br>
+
 
 ---
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants in Arrears
@@ -37,6 +37,83 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
 </a></center>
 <br>
+
+<p>I used Copilot to generate arrears data for Riverfall tenant households. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
+
+<style>
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .data-table th {
+    background-color: #263b4a;
+    color: white;
+    font-weight: 600;
+  }
+
+  .data-table tr:nth-child(even) {
+    background-color: #f5f7f8;
+  }
+
+  .data-table td:first-child {
+    font-weight: 600;
+    width: 28%;
+    color: #263b4a;
+  }
+</style>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Data Field</th>
+      <th>Description and Statistics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current Balance</td>
+      <td>
+        149 properties (23%) are in arrears, with negative
+        balances ranging from -0.04 to -1,853.26.
+        Total arrears amount to -41,192.87.
+        323 properties (50%) have a zero balance (0.00),
+        while 175 properties (27%) are in credit,
+        with credit balances of up to 337.63.
+      </td>
+    </tr>
+    <tr>
+      <td>Account Reference</td>
+      <td>
+        Unique five-digit account reference numbers.
+        Every property has its own reference number,
+        with no duplicates.
+      </td>
+    </tr>
+    <tr>
+      <td>Current Rent (Gross)</td>
+      <td>
+        Weekly rents range from 20.00 to 158.22,
+        with a median of 51.41.
+        87% of properties have weekly rents between
+        20.00 and 80.00.
+        23 properties have weekly rents above 120.00.
+        No weekly rents reach 160.00.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 ### Video Classification: Human Action Recognition on HMDB-51 Dataset
