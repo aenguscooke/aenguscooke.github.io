@@ -15,7 +15,7 @@ I used QGIS to create a map with coordinates of Riverfall's housing schemes: <br
 <center><img src="images/DCCMap.png"/></center>
 <br>
 
-## Deep Learning
+## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants
 
 ### <ins>Master's Thesis</ins>: *"Deep Neural Encoding Models of the Human Visual Cortex to Predict fMRI Responses to Natural Visual Scenes"* <br>
 
