@@ -83,7 +83,14 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
       </td>
     </tr>
   </tbody>
-</table>
+</table><br>
+
+In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation Index for DCC:
+<center><a href="images/Pobal-Arrears.png" target="_blank">
+   <img src="images/Pobal-Arrears.png" alt="Dublin Map" width="500">
+</a></center><br>
+
+At a glance, we can observe that some of Riverfall's tenants are in high arrears within Disadvantaged areas.
 
 ---
 ### Video Classification: Human Action Recognition on HMDB-51 Dataset
