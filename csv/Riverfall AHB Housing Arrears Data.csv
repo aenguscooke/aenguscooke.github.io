@@ -1,0 +1,679 @@
+﻿Scheme ID,Scheme Name,Area,Unit ID,Full Street Address,Asset Type,Longitude,Latitude,Account Reference,Current Balance,Current Rent (Gross),Balance Descrip,Balance Score
+SCH001,Ballygall Orchard,Ballygall,SCH001-001,"1, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291799,53.387663,61895,0,55.13,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-002,"2, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291623,53.387661,68546,-446.17,70.15,Low arrears,3
+SCH001,Ballygall Orchard,Ballygall,SCH001-003,"3, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291405,53.387682,92205,-33.06,48.2,Low arrears,3
+SCH001,Ballygall Orchard,Ballygall,SCH001-004,"4, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291796,53.387702,89451,162.21,87.09,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-005,"5, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291537,53.387801,30130,0,49.06,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-006,"6, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291481,53.387837,30387,0,116.79,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-007,"7, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291754,53.387804,48517,66.62,50.89,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-008,"8, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291812,53.38784,60740,40.24,44.02,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-009,"9, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291647,53.387728,77676,151.93,59.13,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-010,"10, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291526,53.387663,30406,0,34.13,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-011,"11, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291631,53.387854,57181,0,60.54,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-012,"12, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291641,53.387808,47317,0,50.07,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-013,"13, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291755,53.387862,78283,0,75.72,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-014,"14, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291567,53.387874,17979,-1755.2,69.53,High arrears,5
+SCH001,Ballygall Orchard,Ballygall,SCH001-015,"15, Ballygall Orchard, Ballygall, Dublin 11",House,-6.29182,53.387958,26052,0,54.27,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-016,"16, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291684,53.38787,93965,0,69.57,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-017,"17, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291789,53.387711,45102,180.48,66.79,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-018,"18, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291467,53.387895,81872,0,60.9,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-019,"19, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291543,53.387832,72916,0,92.77,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-020,"20, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291465,53.387735,42032,0,63.4,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-021,"21, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291775,53.387927,24108,0,43.84,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-022,"22, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291601,53.38778,82057,-247.88,70.78,Low arrears,3
+SCH001,Ballygall Orchard,Ballygall,SCH001-023,"23, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291491,53.387899,94830,156.63,61.36,Credit balance,1
+SCH001,Ballygall Orchard,Ballygall,SCH001-024,"24, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291698,53.387843,79840,0,41.39,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-025,"25, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291696,53.387868,71577,0,92.96,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-026,"26, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291545,53.387739,54029,0,62.75,Zero balance,2
+SCH001,Ballygall Orchard,Ballygall,SCH001-027,"27, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291513,53.387923,64071,-186.11,64.93,Low arrears,3
+SCH001,Ballygall Orchard,Ballygall,SCH001-028,"28, Ballygall Orchard, Ballygall, Dublin 11",House,-6.291581,53.387794,15499,-1484.17,51.72,High arrears,5
+SCH002,Lagan Road Court,Lagan Road,SCH002-001,"Apartment 1, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300063,53.382058,72790,-51.69,48.69,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-002,"Apartment 2, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300344,53.38196,39084,0,37.78,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-003,"Apartment 3, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300139,53.38187,85060,0,122.35,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-004,"Apartment 4, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300386,53.382049,86631,0,26.4,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-005,"Apartment 5, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300299,53.382092,49549,0,61.81,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-006,"Apartment 6, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300184,53.382042,37655,-55.93,48.34,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-007,"Apartment 7, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300176,53.381983,52336,-66.14,115.54,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-008,"Apartment 8, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.30033,53.381979,73839,0,35.92,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-009,"Apartment 9, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300351,53.381852,57713,0,80.95,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-010,"Apartment 10, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300389,53.382065,14640,143.81,50.92,Credit balance,1
+SCH002,Lagan Road Court,Lagan Road,SCH002-011,"Apartment 11, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300036,53.382113,60941,0,36.52,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-012,"Apartment 12, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300097,53.381917,27722,0,42.69,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-013,"Apartment 13, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300125,53.381927,28152,0,35.65,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-014,"Apartment 14, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300371,53.382045,34879,-291.28,36.8,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-015,"Apartment 15, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300339,53.382112,65729,-460.95,116.74,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-016,"Apartment 16, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.299987,53.382114,90554,0,28.96,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-017,"Apartment 17, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.30011,53.382152,84126,0,42.45,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-018,"Apartment 18, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300039,53.381879,50930,-186.18,53.81,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-019,"Apartment 19, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.299991,53.382028,65537,0,89.33,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-020,"Apartment 20, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300052,53.382159,16917,0,28.34,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-021,"Apartment 21, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.30009,53.381891,58145,214.04,71.43,Credit balance,1
+SCH002,Lagan Road Court,Lagan Road,SCH002-022,"Apartment 22, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300336,53.381867,99820,0,48.26,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-023,"Apartment 23, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300253,53.381861,31817,-31.64,31.39,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-024,"Apartment 24, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300392,53.381908,33567,0,44.63,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-025,"Apartment 25, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300364,53.382132,64163,84.96,40.36,Credit balance,1
+SCH002,Lagan Road Court,Lagan Road,SCH002-026,"Apartment 26, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300337,53.381927,44888,-50.24,47.57,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-027,"Apartment 27, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300055,53.38196,28847,-17.61,51.72,Low arrears,3
+SCH002,Lagan Road Court,Lagan Road,SCH002-028,"Apartment 28, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300134,53.382001,44648,0,59.92,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-029,"Apartment 29, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300101,53.381917,96885,0,20,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-030,"Apartment 30, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300328,53.382003,48199,66.86,37.05,Credit balance,1
+SCH002,Lagan Road Court,Lagan Road,SCH002-031,"Apartment 31, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300222,53.382087,11675,0,94.2,Zero balance,2
+SCH002,Lagan Road Court,Lagan Road,SCH002-032,"Apartment 32, Lagan Road Court, Lagan Road, Finglas South, Dublin 11",Apartment,-6.300062,53.382094,69068,-225.01,54.94,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-001,"1, Kimmage Green, Kimmage, Dublin 12",House,-6.297012,53.318977,77166,68.17,57.99,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-002,"2, Kimmage Green, Kimmage, Dublin 12",House,-6.297079,53.318934,75033,0,46.04,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-003,"3, Kimmage Green, Kimmage, Dublin 12",House,-6.297009,53.318915,54280,13.78,65.51,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-004,"4, Kimmage Green, Kimmage, Dublin 12",House,-6.297384,53.318852,15759,-108.79,70.07,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-005,"5, Kimmage Green, Kimmage, Dublin 12",House,-6.297078,53.31888,61420,0,88.63,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-006,"6, Kimmage Green, Kimmage, Dublin 12",House,-6.297392,53.318853,21658,0,38.22,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-007,"7, Kimmage Green, Kimmage, Dublin 12",House,-6.297215,53.318968,46779,0,37.68,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-008,"8, Kimmage Green, Kimmage, Dublin 12",House,-6.297101,53.319119,50937,0,32.96,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-009,"9, Kimmage Green, Kimmage, Dublin 12",House,-6.297241,53.319132,81272,0,79.39,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-010,"10, Kimmage Green, Kimmage, Dublin 12",House,-6.297014,53.319119,11461,-46.27,75.28,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-011,"11, Kimmage Green, Kimmage, Dublin 12",House,-6.296989,53.319015,85539,9.69,20.02,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-012,"12, Kimmage Green, Kimmage, Dublin 12",House,-6.297361,53.318918,32738,0,33.58,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-013,"13, Kimmage Green, Kimmage, Dublin 12",House,-6.297089,53.319009,92449,-60.44,54.82,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-014,"14, Kimmage Green, Kimmage, Dublin 12",House,-6.297415,53.318899,63279,0,72.18,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-015,"15, Kimmage Green, Kimmage, Dublin 12",House,-6.297011,53.319039,54245,84.88,59.17,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-016,"16, Kimmage Green, Kimmage, Dublin 12",House,-6.297157,53.319098,70583,0,54.49,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-017,"17, Kimmage Green, Kimmage, Dublin 12",House,-6.297411,53.319157,39823,88.54,48.89,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-018,"18, Kimmage Green, Kimmage, Dublin 12",House,-6.297119,53.319068,13099,0,40.92,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-019,"19, Kimmage Green, Kimmage, Dublin 12",House,-6.297399,53.319014,36107,-32.48,33.46,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-020,"20, Kimmage Green, Kimmage, Dublin 12",House,-6.297093,53.319098,68016,23.93,22.71,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-021,"21, Kimmage Green, Kimmage, Dublin 12",House,-6.29699,53.319035,85157,-135.93,61.65,Low arrears,3
+SCH003,Kimmage Green,Kimmage,SCH003-022,"22, Kimmage Green, Kimmage, Dublin 12",House,-6.297149,53.318987,70516,-612.89,89.94,Moderate arrears,4
+SCH003,Kimmage Green,Kimmage,SCH003-023,"23, Kimmage Green, Kimmage, Dublin 12",House,-6.297298,53.319119,14740,0,39.75,Zero balance,2
+SCH003,Kimmage Green,Kimmage,SCH003-024,"24, Kimmage Green, Kimmage, Dublin 12",House,-6.29718,53.319006,94274,46.47,40.04,Credit balance,1
+SCH003,Kimmage Green,Kimmage,SCH003-025,"25, Kimmage Green, Kimmage, Dublin 12",House,-6.297128,53.319009,35181,21.86,117.45,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-001,"Apartment 1, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272802,53.359561,77177,135.09,63.14,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-002,"Apartment 2, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273146,53.359576,55049,0,52.42,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-003,"Apartment 3, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273076,53.359374,94974,120.15,61.93,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-004,"Apartment 4, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273041,53.359596,58248,0,21.87,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-005,"Apartment 5, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272858,53.359547,96532,299.4,131.02,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-006,"Apartment 6, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.27296,53.359603,40130,35.41,70,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-007,"Apartment 7, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272803,53.359384,11589,-229.59,53.23,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-008,"Apartment 8, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273056,53.359507,73690,0,35.54,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-009,"Apartment 9, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272966,53.359442,16452,-81.98,59.43,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-010,"Apartment 10, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273145,53.359528,42194,0,42.35,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-011,"Apartment 11, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272967,53.359373,91749,0,50.5,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-012,"Apartment 12, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272866,53.359637,49775,-274.72,40.23,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-013,"Apartment 13, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272816,53.35938,44998,0,52.24,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-014,"Apartment 14, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273015,53.35937,41837,-39.98,40.2,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-015,"Apartment 15, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273005,53.359548,42301,41.35,48.45,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-016,"Apartment 16, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273016,53.359466,84989,0,25.71,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-017,"Apartment 17, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272847,53.359499,72384,-55.19,49.82,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-018,"Apartment 18, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273061,53.359597,35115,0,46.8,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-019,"Apartment 19, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273054,53.359542,90386,0,50.35,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-020,"Apartment 20, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273004,53.35944,34860,14.75,48.09,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-021,"Apartment 21, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.27296,53.359398,15589,139.23,48.33,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-022,"Apartment 22, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.2728,53.359629,48476,-271.84,38.31,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-023,"Apartment 23, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273013,53.359446,71342,0,53.27,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-024,"Apartment 24, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273202,53.359579,33045,0,38.82,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-025,"Apartment 25, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272875,53.359361,49222,85.41,56.23,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-026,"Apartment 26, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273074,53.359431,33691,0,45.81,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-027,"Apartment 27, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272972,53.359549,51776,-55.75,36.4,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-028,"Apartment 28, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272978,53.35949,52676,0,24.84,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-029,"Apartment 29, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272972,53.359348,79410,-615.76,25.01,Moderate arrears,4
+SCH004,Phibsborough Place,Phibsborough,SCH004-030,"Apartment 30, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272931,53.359659,90750,13.76,37.72,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-031,"Apartment 31, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273142,53.359605,44611,0,49.83,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-032,"Apartment 32, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273104,53.359368,84416,0,35.52,Zero balance,2
+SCH004,Phibsborough Place,Phibsborough,SCH004-033,"Apartment 33, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273052,53.359541,11338,337.63,139.4,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-034,"Apartment 34, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273073,53.359369,31048,59.9,42.22,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-035,"Apartment 35, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.272845,53.359579,88885,8.84,64.94,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-036,"Apartment 36, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273215,53.359574,24052,-132.5,72.03,Low arrears,3
+SCH004,Phibsborough Place,Phibsborough,SCH004-037,"Apartment 37, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273037,53.359513,28070,191.42,126.49,Credit balance,1
+SCH004,Phibsborough Place,Phibsborough,SCH004-038,"Apartment 38, Phibsborough Place, Phibsborough, Dublin 7",Apartment,-6.273001,53.359466,28284,115.94,51.19,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-001,"1, Beaumont Grove, Beaumont, Dublin 9",House,-6.242644,53.386416,94180,0,84.99,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-002,"2, Beaumont Grove, Beaumont, Dublin 9",House,-6.24244,53.386441,21202,0,60.49,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-003,"3, Beaumont Grove, Beaumont, Dublin 9",House,-6.242361,53.386601,64432,0,142.34,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-004,"4, Beaumont Grove, Beaumont, Dublin 9",House,-6.242327,53.386342,77299,-43.94,140.23,Low arrears,3
+SCH005,Beaumont Grove,Beaumont,SCH005-005,"5, Beaumont Grove, Beaumont, Dublin 9",House,-6.242291,53.386488,97313,93.51,50.39,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-006,"6, Beaumont Grove, Beaumont, Dublin 9",House,-6.242414,53.386651,95997,-34.41,64.17,Low arrears,3
+SCH005,Beaumont Grove,Beaumont,SCH005-007,"7, Beaumont Grove, Beaumont, Dublin 9",House,-6.24245,53.386405,18669,-274.97,48.5,Low arrears,3
+SCH005,Beaumont Grove,Beaumont,SCH005-008,"8, Beaumont Grove, Beaumont, Dublin 9",House,-6.242408,53.386514,63510,44.33,54.25,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-009,"9, Beaumont Grove, Beaumont, Dublin 9",House,-6.242414,53.386597,75530,0,62.83,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-010,"10, Beaumont Grove, Beaumont, Dublin 9",House,-6.24247,53.386432,57568,0,149.49,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-011,"11, Beaumont Grove, Beaumont, Dublin 9",House,-6.242591,53.386616,50703,7.85,33.17,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-012,"12, Beaumont Grove, Beaumont, Dublin 9",House,-6.242334,53.386557,53490,0,29.05,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-013,"13, Beaumont Grove, Beaumont, Dublin 9",House,-6.242577,53.386555,14677,149.26,60.57,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-014,"14, Beaumont Grove, Beaumont, Dublin 9",House,-6.242463,53.386345,10838,91.44,43.07,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-015,"15, Beaumont Grove, Beaumont, Dublin 9",House,-6.24233,53.3866,83274,16.72,35.5,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-016,"16, Beaumont Grove, Beaumont, Dublin 9",House,-6.242576,53.386609,50661,-496.87,115.19,Low arrears,3
+SCH005,Beaumont Grove,Beaumont,SCH005-017,"17, Beaumont Grove, Beaumont, Dublin 9",House,-6.242441,53.386367,51630,-513.02,71.8,Moderate arrears,4
+SCH005,Beaumont Grove,Beaumont,SCH005-018,"18, Beaumont Grove, Beaumont, Dublin 9",House,-6.242434,53.386398,13173,0,58.1,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-019,"19, Beaumont Grove, Beaumont, Dublin 9",House,-6.242347,53.386513,21061,0,45.54,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-020,"20, Beaumont Grove, Beaumont, Dublin 9",House,-6.242346,53.386457,98371,53.95,97.23,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-021,"21, Beaumont Grove, Beaumont, Dublin 9",House,-6.242457,53.386341,87871,-107.33,66.83,Low arrears,3
+SCH005,Beaumont Grove,Beaumont,SCH005-022,"22, Beaumont Grove, Beaumont, Dublin 9",House,-6.242679,53.386511,40294,-1185.35,52.46,High arrears,5
+SCH005,Beaumont Grove,Beaumont,SCH005-023,"23, Beaumont Grove, Beaumont, Dublin 9",House,-6.242343,53.386567,23782,0,33.65,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-024,"24, Beaumont Grove, Beaumont, Dublin 9",House,-6.242488,53.386639,85220,0,64.73,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-025,"25, Beaumont Grove, Beaumont, Dublin 9",House,-6.242292,53.386585,17983,0,52.75,Zero balance,2
+SCH005,Beaumont Grove,Beaumont,SCH005-026,"26, Beaumont Grove, Beaumont, Dublin 9",House,-6.242425,53.386648,35001,86.99,43.53,Credit balance,1
+SCH005,Beaumont Grove,Beaumont,SCH005-027,"27, Beaumont Grove, Beaumont, Dublin 9",House,-6.242364,53.386385,82141,-431.36,39.99,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-001,"Apartment 1, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274008,53.354937,18546,0,36.18,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-002,"Apartment 2, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273272,53.35495,19323,0,43.44,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-003,"Apartment 3, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274298,53.354868,40401,-714.95,114.29,Moderate arrears,4
+SCH006,Canal Gate House,Broadstone,SCH006-004,"Apartment 4, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273591,53.354935,72834,58.98,48.48,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-005,"Apartment 5, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274014,53.354888,59546,66.18,36.74,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-006,"Apartment 6, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273373,53.354857,92823,-24.76,59.09,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-007,"Apartment 7, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273995,53.354946,86636,55.67,45.84,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-008,"Apartment 8, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273223,53.354939,76643,0,43.54,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-009,"Apartment 9, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274016,53.35484,62183,0,36.51,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-010,"Apartment 10, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273324,53.354879,22938,0,41.43,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-011,"Apartment 11, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273995,53.354938,54816,0,32.92,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-012,"Apartment 12, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.27327,53.354939,12311,0,95.95,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-013,"Apartment 13, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274275,53.354936,49921,0,33.18,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-014,"Apartment 14, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273589,53.354947,30400,0,56.34,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-015,"Apartment 15, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274025,53.354865,14735,0,35.23,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-016,"Apartment 16, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.27329,53.354895,22702,-176.13,116.01,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-017,"Apartment 17, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274258,53.354937,41844,0,85.88,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-018,"Apartment 18, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273539,53.35484,42291,0,30.88,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-019,"Apartment 19, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274306,53.354878,25959,101.47,37.72,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-020,"Apartment 20, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.27327,53.354959,52398,-69.35,38.27,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-021,"Apartment 21, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274269,53.354918,25236,-17.23,49.93,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-022,"Apartment 22, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273466,53.354961,78538,-30.22,28.76,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-023,"Apartment 23, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274161,53.354955,89805,0,53.61,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-024,"Apartment 24, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273586,53.354959,66534,-199,36.47,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-025,"Apartment 25, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274312,53.354958,86676,13.68,39.84,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-026,"Apartment 26, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273523,53.354851,23067,-77.82,50.78,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-027,"Apartment 27, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274204,53.354929,20129,0,40.74,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-028,"Apartment 28, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273502,53.354913,91218,0,55.82,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-029,"Apartment 29, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274171,53.354886,25872,0,20,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-030,"Apartment 30, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273391,53.354869,26616,47.31,30.99,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-031,"Apartment 31, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274088,53.354837,28614,0,67.02,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-032,"Apartment 32, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273244,53.354905,23103,105.59,56.75,Credit balance,1
+SCH006,Canal Gate House,Broadstone,SCH006-033,"Apartment 33, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274084,53.35493,73844,0,30.67,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-034,"Apartment 34, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273352,53.354883,40865,0,48.11,Zero balance,2
+SCH006,Canal Gate House,Broadstone,SCH006-035,"Apartment 35, Block A, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.274357,53.354921,63265,-91.5,71.15,Low arrears,3
+SCH006,Canal Gate House,Broadstone,SCH006-036,"Apartment 36, Block B, Canal Gate House, Granary Lane, Broadstone, Dublin 7",Apartment,-6.273495,53.354877,85422,-13.51,35.49,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-001,"Apartment 1, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236407,53.349675,44519,-76.29,58.4,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-002,"Apartment 2, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.23658,53.349688,19313,0,37.21,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-003,"Apartment 3, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236541,53.349674,82965,0,26.47,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-004,"Apartment 4, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236657,53.34969,26169,184.81,103.93,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-005,"Apartment 5, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236314,53.349722,96942,42.66,43.15,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-006,"Apartment 6, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.23633,53.349715,99524,-48.7,56.8,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-007,"Apartment 7, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236584,53.349706,30416,61.7,42.08,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-008,"Apartment 8, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236711,53.349673,74498,0,50.57,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-009,"Apartment 9, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.23653,53.34971,76366,0,62.95,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-010,"Apartment 10, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236435,53.349696,34774,0,20,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-011,"Apartment 11, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236524,53.349664,18885,-267.71,46.03,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-012,"Apartment 12, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236511,53.34975,22171,-22.5,37.22,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-013,"Apartment 13, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236375,53.349658,18799,0,52.26,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-014,"Apartment 14, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236675,53.349702,92296,0,62.3,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-015,"Apartment 15, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236444,53.349679,92909,0,23.57,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-016,"Apartment 16, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236366,53.349732,92177,40.17,52.91,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-017,"Apartment 17, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236427,53.349665,83507,94.69,41.3,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-018,"Apartment 18, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236627,53.34964,63433,-70.78,47.6,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-019,"Apartment 19, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236608,53.349697,51987,-13.57,25.11,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-020,"Apartment 20, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236353,53.349646,81697,0,46.51,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-021,"Apartment 21, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236536,53.349716,68690,0,66.47,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-022,"Apartment 22, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236629,53.349725,65402,0,51.14,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-023,"Apartment 23, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236502,53.349668,43364,88.87,34.9,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-024,"Apartment 24, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236434,53.349638,68075,75.97,38.01,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-025,"Apartment 25, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236394,53.349734,16652,-191.79,104.09,Low arrears,3
+SCH007,Ferryman's Quay House,North Wall,SCH007-026,"Apartment 26, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236666,53.349691,51938,0,61.99,Zero balance,2
+SCH007,Ferryman's Quay House,North Wall,SCH007-027,"Apartment 27, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236637,53.349758,91333,218.15,85,Credit balance,1
+SCH007,Ferryman's Quay House,North Wall,SCH007-028,"Apartment 28, Ferryman's Quay House, Lighterman Street, North Wall, Dublin 1",Apartment,-6.236492,53.349643,50300,-216.76,51.39,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-001,"Apartment 1, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232824,53.348802,19007,0,51.93,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-002,"Apartment 2, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233154,53.348846,44548,0,36.04,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-003,"Apartment 3, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232987,53.348857,47452,-50.61,57.75,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-004,"Apartment 4, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233077,53.348882,31258,-166.14,51.57,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-005,"Apartment 5, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233024,53.34889,96220,-362.25,46.23,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-006,"Apartment 6, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232835,53.348841,39990,0,54.34,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-007,"Apartment 7, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232829,53.348843,79474,0,64.12,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-008,"Apartment 8, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233144,53.348895,87850,-82.02,33.26,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-009,"Apartment 9, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233021,53.348882,16872,0,60.4,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-010,"Apartment 10, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232857,53.348822,83508,0,46.68,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-011,"Apartment 11, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232883,53.348848,92068,0,33.88,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-012,"Apartment 12, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.23311,53.348842,66400,-35.05,69.89,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-013,"Apartment 13, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.23291,53.348817,87642,-190.69,54.42,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-014,"Apartment 14, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233069,53.348899,14773,0,26.01,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-015,"Apartment 15, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233177,53.348806,69921,0,36.73,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-016,"Apartment 16, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233049,53.348806,30307,44.7,45.72,Credit balance,1
+SCH008,Dockside Court,North Wall,SCH008-017,"Apartment 17, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233121,53.348839,80340,0,42.65,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-018,"Apartment 18, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233071,53.348846,64799,0,32.18,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-019,"Apartment 19, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233184,53.348892,72825,11.15,60.89,Credit balance,1
+SCH008,Dockside Court,North Wall,SCH008-020,"Apartment 20, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233047,53.348884,77416,0,36.46,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-021,"Apartment 21, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232812,53.34879,72733,176.81,90.35,Credit balance,1
+SCH008,Dockside Court,North Wall,SCH008-022,"Apartment 22, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.23284,53.34886,74389,-375.53,70.07,Low arrears,3
+SCH008,Dockside Court,North Wall,SCH008-023,"Apartment 23, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.23301,53.348906,20125,0,32.19,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-024,"Apartment 24, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233085,53.348836,29779,17.52,42.76,Credit balance,1
+SCH008,Dockside Court,North Wall,SCH008-025,"Apartment 25, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232835,53.348892,86167,-609.65,80.52,Moderate arrears,4
+SCH008,Dockside Court,North Wall,SCH008-026,"Apartment 26, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232984,53.34888,50276,0,27.1,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-027,"Apartment 27, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232874,53.3489,54901,160.44,58.88,Credit balance,1
+SCH008,Dockside Court,North Wall,SCH008-028,"Apartment 28, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233005,53.348821,84922,0,46.94,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-029,"Apartment 29, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.233006,53.348836,32762,0,61.33,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-030,"Apartment 30, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232929,53.348887,50914,-1379.29,50.69,High arrears,5
+SCH008,Dockside Court,North Wall,SCH008-031,"Apartment 31, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232906,53.348893,17899,0,31,Zero balance,2
+SCH008,Dockside Court,North Wall,SCH008-032,"Apartment 32, Dockside Court, Capstan Place, North Wall, Dublin 1",Apartment,-6.232823,53.34891,47392,57.12,26.5,Credit balance,1
+SCH009,Tidewater Row,East Wall,SCH009-001,"1 Tidewater Row, East Wall, Dublin 3",House,-6.233108,53.354532,36278,-111.98,56.08,Low arrears,3
+SCH009,Tidewater Row,East Wall,SCH009-002,"3 Tidewater Row, East Wall, Dublin 3",House,-6.233007,53.354521,61539,-35.34,37.04,Low arrears,3
+SCH009,Tidewater Row,East Wall,SCH009-003,"5 Tidewater Row, East Wall, Dublin 3",House,-6.232907,53.354524,51441,-1504.89,50.37,High arrears,5
+SCH009,Tidewater Row,East Wall,SCH009-004,"7 Tidewater Row, East Wall, Dublin 3",House,-6.232806,53.354512,34474,0,42.34,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-005,"9 Tidewater Row, East Wall, Dublin 3",House,-6.232699,53.354509,51823,0,58.5,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-006,"11 Tidewater Row, East Wall, Dublin 3",House,-6.232593,53.354508,93388,0,35.17,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-007,"13 Tidewater Row, East Wall, Dublin 3",House,-6.23249,53.354503,71780,-109.2,57.6,Low arrears,3
+SCH009,Tidewater Row,East Wall,SCH009-008,"15 Tidewater Row, East Wall, Dublin 3",House,-6.232382,53.354497,15420,0,139.83,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-009,"17 Tidewater Row, East Wall, Dublin 3",House,-6.232276,53.35449,60992,-42.22,60.38,Low arrears,3
+SCH009,Tidewater Row,East Wall,SCH009-010,"19 Tidewater Row, East Wall, Dublin 3",House,-6.232179,53.354487,63950,0,78.76,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-011,"21 Tidewater Row, East Wall, Dublin 3",House,-6.232071,53.354472,52296,0,117.06,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-012,"23 Tidewater Row, East Wall, Dublin 3",House,-6.231953,53.354466,33989,11,39.61,Credit balance,1
+SCH009,Tidewater Row,East Wall,SCH009-013,"25 Tidewater Row, East Wall, Dublin 3",House,-6.231864,53.354463,33307,0,68.45,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-014,"2 Tidewater Row, East Wall, Dublin 3",House,-6.233138,53.354336,71130,0,131.32,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-015,"4 Tidewater Row, East Wall, Dublin 3",House,-6.233044,53.354329,84946,229.07,109.21,Credit balance,1
+SCH009,Tidewater Row,East Wall,SCH009-016,"6 Tidewater Row, East Wall, Dublin 3",House,-6.232941,53.354328,93717,-53.71,43.25,Low arrears,3
+SCH009,Tidewater Row,East Wall,SCH009-017,"8 Tidewater Row, East Wall, Dublin 3",House,-6.23283,53.354315,48197,0,150.14,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-018,"10 Tidewater Row, East Wall, Dublin 3",House,-6.232727,53.354314,57218,61.58,44.93,Credit balance,1
+SCH009,Tidewater Row,East Wall,SCH009-019,"12 Tidewater Row, East Wall, Dublin 3",House,-6.232611,53.354309,52684,57.06,57.49,Credit balance,1
+SCH009,Tidewater Row,East Wall,SCH009-020,"14 Tidewater Row, East Wall, Dublin 3",House,-6.232509,53.354298,16379,0,48.95,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-021,"16 Tidewater Row, East Wall, Dublin 3",House,-6.232413,53.354297,73534,0,47.11,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-022,"18 Tidewater Row, East Wall, Dublin 3",House,-6.232297,53.354291,85664,0,54.79,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-023,"20 Tidewater Row, East Wall, Dublin 3",House,-6.232192,53.354284,49871,0,61.96,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-024,"22 Tidewater Row, East Wall, Dublin 3",House,-6.232087,53.354276,45750,0,49.63,Zero balance,2
+SCH009,Tidewater Row,East Wall,SCH009-025,"24 Tidewater Row, East Wall, Dublin 3",House,-6.231988,53.354278,26318,116.08,52.47,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-001,"Apartment 1, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228468,53.356034,42486,0,56.49,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-002,"Apartment 2, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228152,53.356013,58559,-223.79,54.2,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-003,"Apartment 3, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.22846,53.356061,20381,0,48.4,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-004,"Apartment 4, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228181,53.355981,77887,32.55,45.28,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-005,"Apartment 5, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.22833,53.355984,25627,121.28,48.15,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-006,"Apartment 6, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228297,53.35598,73304,0,27.44,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-007,"Apartment 7, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228153,53.356041,67407,0,56.91,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-008,"Apartment 8, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228466,53.356058,63466,-379.06,48.02,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-009,"Apartment 9, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228243,53.356041,64566,-111.97,57.7,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-010,"Apartment 10, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228213,53.355992,90826,58.97,20.66,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-011,"Apartment 11, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228201,53.356059,56772,-353.3,20.4,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-012,"Apartment 12, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228397,53.356039,28321,-126.71,25.78,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-013,"Apartment 13, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228284,53.355998,27782,87.29,35.23,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-014,"Apartment 14, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228327,53.356029,21327,0,36.59,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-015,"Apartment 15, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228398,53.356044,12222,0,45.63,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-016,"Apartment 16, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228161,53.355948,40391,0,51.41,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-017,"Apartment 17, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228139,53.355968,47455,-73.66,46.19,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-018,"Apartment 18, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228315,53.356014,87097,26.82,47.2,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-019,"Apartment 19, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228351,53.355941,68819,-41.15,40.11,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-020,"Apartment 20, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228152,53.35596,50701,0,60.45,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-021,"Apartment 21, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228421,53.356037,46313,0,48.67,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-022,"Apartment 22, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228367,53.356048,44739,-31.81,41.38,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-023,"Apartment 23, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228215,53.355972,70047,0,50.55,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-024,"Apartment 24, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228506,53.356056,53681,0,41.35,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-025,"Apartment 25, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228475,53.356028,19613,100.87,46.4,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-026,"Apartment 26, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228305,53.356032,53085,-389.43,55.48,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-027,"Apartment 27, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.22822,53.356018,17304,109.68,40.12,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-028,"Apartment 28, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228304,53.356037,94273,0,34.89,Zero balance,2
+SCH010,Tolka Quay Court,East Wall,SCH010-029,"Apartment 29, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228471,53.355965,10306,-72.82,46.55,Low arrears,3
+SCH010,Tolka Quay Court,East Wall,SCH010-030,"Apartment 30, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228219,53.355976,95028,31.54,57.02,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-031,"Apartment 31, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228266,53.355997,77596,68.59,33.27,Credit balance,1
+SCH010,Tolka Quay Court,East Wall,SCH010-032,"Apartment 32, Tolka Quay Court, Pilot View, East Wall, Dublin 3",Apartment,-6.228287,53.355991,63582,-21.82,60.12,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-001,"1 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366913,53.333004,94037,-300.26,47.38,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-002,"3 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.36681,53.333013,62792,0,62.58,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-003,"5 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366699,53.333024,61509,0,46.3,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-004,"7 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366595,53.333042,51268,0,63.94,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-005,"9 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366492,53.333045,99786,0,61.38,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-006,"11 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366387,53.333057,33366,0,48.58,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-007,"13 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366286,53.333073,85674,0,51.86,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-008,"15 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366183,53.333086,74226,-88.16,56.04,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-009,"17 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366075,53.33309,73569,0,108.43,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-010,"19 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365979,53.333101,45207,-52.25,41.81,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-011,"21 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365869,53.33311,10768,0,46.6,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-012,"23 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365778,53.33312,20738,0,67.81,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-013,"25 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.36567,53.33314,48598,0,33.65,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-014,"27 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.36556,53.333149,65386,0,61.23,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-015,"29 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365466,53.333152,39037,0,58.04,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-016,"31 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365359,53.333168,66685,0,33.99,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-017,"33 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365254,53.333184,69065,234.75,100.1,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-018,"35 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365152,53.333194,89468,38.66,59.01,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-019,"2 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.36686,53.332805,32308,64.07,55.55,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-020,"4 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366749,53.332822,92632,0,118.3,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-021,"6 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366642,53.332828,99204,-145.87,101.03,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-022,"8 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366536,53.332847,19318,0,49.17,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-023,"10 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366445,53.332851,94393,0,61.67,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-024,"12 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366333,53.332864,43617,37.91,52.11,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-025,"14 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366229,53.332877,40835,-770.66,118.09,Moderate arrears,4
+SCH011,Gallan Park,Gallanstown,SCH011-026,"16 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366122,53.332885,53546,0,45.35,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-027,"18 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.366016,53.332895,91567,41.54,53.98,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-028,"20 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365918,53.332907,32863,0,32.97,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-029,"22 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365814,53.332914,41462,0,47.05,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-030,"24 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365704,53.332926,23577,58.91,50.87,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-031,"26 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365604,53.332942,55572,-65.98,54.39,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-032,"28 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365509,53.332947,88414,-369.59,60.44,Low arrears,3
+SCH011,Gallan Park,Gallanstown,SCH011-033,"30 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365406,53.332963,96330,55.96,33.5,Credit balance,1
+SCH011,Gallan Park,Gallanstown,SCH011-034,"32 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.365303,53.332973,78364,0,34.13,Zero balance,2
+SCH011,Gallan Park,Gallanstown,SCH011-035,"34 Gallan Park, Gallanstown, Ballyfermot, Dublin 10",House,-6.36519,53.332984,70440,0,83.19,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-001,"1 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372065,53.335191,77647,145.46,55.83,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-002,"3 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372021,53.335129,46455,-134.84,49.96,Low arrears,3
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-003,"5 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371985,53.335075,34187,54.45,30.05,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-004,"7 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371947,53.335012,53688,0,52.95,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-005,"9 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371914,53.334957,37062,0,69.01,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-006,"11 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371882,53.334893,96838,-217.14,45.44,Low arrears,3
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-007,"13 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371842,53.334838,98989,0,48.16,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-008,"15 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371803,53.33477,84531,-31.42,56.54,Low arrears,3
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-009,"17 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371778,53.334714,56255,148.61,65.14,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-010,"19 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371732,53.334657,60129,0,120.63,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-011,"21 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371704,53.334593,33287,0,81.27,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-012,"23 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371661,53.334541,83552,0,50.2,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-013,"25 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.37162,53.334479,19291,9.91,66.67,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-014,"2 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372372,53.335116,23318,124.67,76.71,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-015,"4 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372344,53.335061,83906,-1334.17,55.94,High arrears,5
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-016,"6 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372303,53.335,24804,-261.73,150.19,Low arrears,3
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-017,"8 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372271,53.334948,44278,0,59.47,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-018,"10 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372221,53.334885,53170,134.2,66.95,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-019,"12 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372183,53.334831,42841,120.83,51.03,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-020,"14 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372152,53.334764,86766,0,24.73,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-021,"16 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372128,53.33471,38812,39.35,44.94,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-022,"18 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.372084,53.33465,60012,0,46.05,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-023,"20 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.37204,53.334586,62624,0,130.63,Zero balance,2
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-024,"22 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.37201,53.334531,70688,-1853.26,80.84,High arrears,5
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-025,"24 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371976,53.334466,97725,50.24,64.31,Credit balance,1
+SCH012,Cherrywood Lawn,Gallanstown,SCH012-026,"26 Cherrywood Lawn, Gallanstown, Ballyfermot, Dublin 10",House,-6.371942,53.33441,69854,-28.4,47.24,Low arrears,3
+SCH013,Lansdale Crescent,Drimnagh,SCH013-001,"1 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.317169,53.332679,44015,5.26,41,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-002,"3 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.317081,53.33271,80899,0,71.15,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-003,"5 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316985,53.332747,50843,0,58.09,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-004,"7 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316901,53.332775,25590,-20.25,36.19,Low arrears,3
+SCH013,Lansdale Crescent,Drimnagh,SCH013-005,"9 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316814,53.332805,19927,0,43.07,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-006,"11 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316711,53.332837,33559,203.93,77.68,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-007,"13 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316628,53.332875,57103,205.68,110.18,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-008,"15 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316534,53.332902,47727,162.63,117.1,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-009,"17 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316448,53.332929,41939,0,52.75,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-010,"19 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316357,53.332967,51900,0,100.57,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-011,"21 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316261,53.332998,95063,-332.93,43.49,Low arrears,3
+SCH013,Lansdale Crescent,Drimnagh,SCH013-012,"23 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316178,53.333028,80674,0,66.57,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-013,"25 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316073,53.333058,97226,0,109.77,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-014,"27 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.315986,53.333086,16587,84.79,68.63,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-015,"2 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.317001,53.332511,38078,0,60.79,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-016,"4 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316924,53.332538,59313,0,63.6,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-017,"6 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316827,53.332574,23555,97.08,76.81,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-018,"8 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316744,53.33261,28526,0,39.35,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-019,"10 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316638,53.332635,46390,35.05,57.27,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-020,"12 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316561,53.332671,91677,23.15,43.76,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-021,"14 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316463,53.332701,43274,0,71.71,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-022,"16 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316372,53.332728,34205,8.54,51.11,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-023,"18 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316274,53.332767,50945,119.76,70.18,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-024,"20 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316194,53.332794,80459,0,38.72,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-025,"22 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.3161,53.332829,30153,0,149.71,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-026,"24 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.316007,53.33286,43939,0,40.01,Zero balance,2
+SCH013,Lansdale Crescent,Drimnagh,SCH013-027,"26 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.315909,53.332885,34023,101.1,57.76,Credit balance,1
+SCH013,Lansdale Crescent,Drimnagh,SCH013-028,"28 Lansdale Crescent, Drimnagh, Dublin 12",House,-6.315819,53.332918,92948,77.55,47.61,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-001,"Apartment 1, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323241,53.331473,46168,0,41.8,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-002,"Apartment 2, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322709,53.331511,28498,-95.17,32.96,Low arrears,3
+SCH014,Mourne Court,Drimnagh,SCH014-003,"Apartment 3, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323166,53.331499,25252,112.41,63.34,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-004,"Apartment 4, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322772,53.331505,97096,0,119.71,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-005,"Apartment 5, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323441,53.331507,41500,0,27.34,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-006,"Apartment 6, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322606,53.331494,82440,0,131.18,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-007,"Apartment 7, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323451,53.331461,11952,-898.93,42.13,Moderate arrears,4
+SCH014,Mourne Court,Drimnagh,SCH014-008,"Apartment 8, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322541,53.331509,95374,-186.77,37.04,Low arrears,3
+SCH014,Mourne Court,Drimnagh,SCH014-009,"Apartment 9, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323488,53.331535,22843,0,58.02,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-010,"Apartment 10, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322816,53.331531,35629,0,34.73,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-011,"Apartment 11, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.32329,53.331539,62539,0,43.35,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-012,"Apartment 12, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322672,53.331521,65003,23.9,57.19,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-013,"Apartment 13, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323241,53.33156,25170,0,51.78,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-014,"Apartment 14, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322626,53.331442,97171,0,92.89,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-015,"Apartment 15, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323375,53.331511,93468,0,98.07,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-016,"Apartment 16, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322468,53.331547,31974,0,49.54,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-017,"Apartment 17, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323401,53.331503,63633,-639.15,40.8,Moderate arrears,4
+SCH014,Mourne Court,Drimnagh,SCH014-018,"Apartment 18, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322642,53.331528,71661,0,45.7,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-019,"Apartment 19, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323414,53.331519,78307,31.9,52.84,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-020,"Apartment 20, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.32277,53.331496,15593,-95.76,35.19,Low arrears,3
+SCH014,Mourne Court,Drimnagh,SCH014-021,"Apartment 21, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323178,53.33148,23807,0,54.26,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-022,"Apartment 22, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322543,53.331519,78081,49.87,42.28,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-023,"Apartment 23, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323228,53.331544,24723,73.65,43.71,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-024,"Apartment 24, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322473,53.331485,43928,-62.64,34.65,Low arrears,3
+SCH014,Mourne Court,Drimnagh,SCH014-025,"Apartment 25, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323453,53.331528,30723,47.94,59.89,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-026,"Apartment 26, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322515,53.331547,61266,0,46.54,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-027,"Apartment 27, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323572,53.331446,78774,0,25.8,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-028,"Apartment 28, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322569,53.331553,59333,-659.36,109.17,Moderate arrears,4
+SCH014,Mourne Court,Drimnagh,SCH014-029,"Apartment 29, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323167,53.331531,64327,55.87,43.66,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-030,"Apartment 30, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322652,53.331449,57772,120.86,44.18,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-031,"Apartment 31, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.32332,53.331547,32488,0,31.44,Zero balance,2
+SCH014,Mourne Court,Drimnagh,SCH014-032,"Apartment 32, Block B, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.322648,53.331524,64948,106.91,45.31,Credit balance,1
+SCH014,Mourne Court,Drimnagh,SCH014-033,"Apartment 33, Block A, Mourne Court, Benbaun Walk, Drimnagh, Dublin 12",Apartment,-6.323206,53.331443,35649,84.71,41.91,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-001,"Apartment 1, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225287,53.341184,47011,59.25,32.78,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-002,"Apartment 2, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225349,53.341204,71412,-51.04,20,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-003,"Apartment 3, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225172,53.341237,60800,96.56,36.44,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-004,"Apartment 4, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225339,53.341147,32302,0,47.83,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-005,"Apartment 5, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225044,53.341215,51595,0,47.02,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-006,"Apartment 6, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225309,53.341252,61969,0,62.84,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-007,"Apartment 7, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.22535,53.341195,63908,-23.53,61.23,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-008,"Apartment 8, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225304,53.341169,53656,-43.54,49.82,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-009,"Apartment 9, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225407,53.341238,50653,0,58.07,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-010,"Apartment 10, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225031,53.341222,35761,0,69.2,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-011,"Apartment 11, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225344,53.341193,33321,0,38.26,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-012,"Apartment 12, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225265,53.341211,34661,108.15,36.05,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-013,"Apartment 13, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225141,53.34119,76281,0,61.66,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-014,"Apartment 14, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225305,53.341243,15977,0,56.46,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-015,"Apartment 15, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225327,53.341185,22452,138.03,147.48,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-016,"Apartment 16, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225207,53.341167,28839,0,47.6,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-017,"Apartment 17, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.22517,53.341209,39922,0,57.16,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-018,"Apartment 18, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.224992,53.341174,45653,73.46,66.94,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-019,"Apartment 19, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.224999,53.34122,72481,-228.08,33.23,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-020,"Apartment 20, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225295,53.341208,60070,78.09,54.33,Credit balance,1
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-021,"Apartment 21, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225122,53.341231,25845,0,76.6,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-022,"Apartment 22, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.22539,53.341213,67879,-507.07,60.88,Moderate arrears,4
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-023,"Apartment 23, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225201,53.341251,81159,-117.81,47.55,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-024,"Apartment 24, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.22529,53.341238,76532,0,35.82,Zero balance,2
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-025,"Apartment 25, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225155,53.341181,26249,-126.22,65.25,Low arrears,3
+SCH015,Poolbeg Gate Court,Ringsend,SCH015-026,"Apartment 26, Poolbeg Gate Court, Lightkeeper Walk, Ringsend, Dublin 4",Apartment,-6.225142,53.341215,49819,155.66,52.53,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-001,"1 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.227148,53.339405,15015,51.92,26.7,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-002,"3 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.227121,53.339459,63003,0,116.21,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-003,"5 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.227097,53.339523,65025,0,66.43,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-004,"7 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.227065,53.339578,88909,61.93,44.24,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-005,"9 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.227045,53.339646,60566,173.74,66.04,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-006,"11 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.22702,53.3397,90736,0,39.96,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-007,"13 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226986,53.33977,86014,71.83,55.19,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-008,"15 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226959,53.33983,58981,0,60.06,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-009,"17 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226927,53.339884,57467,45.18,26.62,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-010,"19 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226899,53.339947,21283,-68.99,58.48,Low arrears,3
+SCH016,Dodder Point Terrace,Ringsend,SCH016-011,"21 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226873,53.34001,83820,13.43,27.41,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-012,"23 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226854,53.340064,98020,58.04,56.49,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-013,"25 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226815,53.340125,34427,0,67.57,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-014,"27 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226788,53.340194,20462,0,45.35,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-015,"29 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226765,53.340256,21275,0,90.63,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-016,"2 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226823,53.339353,83256,0,50,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-017,"4 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226806,53.339413,46479,0,63.27,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-018,"6 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226785,53.339471,13635,0,60.81,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-019,"8 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.22675,53.339533,19994,-105.01,67.98,Low arrears,3
+SCH016,Dodder Point Terrace,Ringsend,SCH016-020,"10 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226719,53.339593,47533,-410.54,58.5,Low arrears,3
+SCH016,Dodder Point Terrace,Ringsend,SCH016-021,"12 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226689,53.339658,10674,120.7,45.04,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-022,"14 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226674,53.339711,24659,0,43.55,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-023,"16 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226649,53.339779,60619,-295.3,148.93,Low arrears,3
+SCH016,Dodder Point Terrace,Ringsend,SCH016-024,"18 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226612,53.33984,79602,123.89,48.22,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-025,"20 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226591,53.339891,57074,0,95.01,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-026,"22 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226553,53.339961,31295,0,54.44,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-027,"24 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.226535,53.340016,91720,0,50.5,Zero balance,2
+SCH016,Dodder Point Terrace,Ringsend,SCH016-028,"26 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.22651,53.340083,14054,33.41,29.79,Credit balance,1
+SCH016,Dodder Point Terrace,Ringsend,SCH016-029,"28 Dodder Point Terrace, Ringsend, Dublin 4",House,-6.22648,53.340139,26129,-323.57,132.58,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-001,"1 Dodder Bank Row, Irishtown, Dublin 4",House,-6.22245,53.338469,11986,0,55.37,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-002,"3 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222344,53.338456,37598,0,105.68,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-003,"5 Dodder Bank Row, Irishtown, Dublin 4",House,-6.22223,53.338449,63232,14.29,20,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-004,"7 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222134,53.338436,14393,0,41.05,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-005,"9 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222026,53.338429,21237,0,42.04,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-006,"11 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221924,53.338417,91065,107.4,105.56,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-007,"13 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221821,53.338408,31563,0,62.16,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-008,"15 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221723,53.338394,84010,0,62.6,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-009,"17 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221621,53.33838,19132,0,38.25,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-010,"19 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221517,53.338369,40830,123.37,78.13,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-011,"21 Dodder Bank Row, Irishtown, Dublin 4",House,-6.2214,53.338358,48110,-135.83,68.51,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-012,"23 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221297,53.33835,72774,0,72.42,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-013,"25 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221209,53.338335,63530,0,24.51,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-014,"27 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221089,53.338331,78212,0,59.63,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-015,"2 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222497,53.338269,15536,234.8,86.22,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-016,"4 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222404,53.338264,74979,-82.39,48.51,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-017,"6 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222287,53.338247,71560,0,69.21,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-018,"8 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222195,53.338246,45921,-178.25,51.57,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-019,"10 Dodder Bank Row, Irishtown, Dublin 4",House,-6.222083,53.338227,27661,0,57.78,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-020,"12 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221978,53.33822,57027,-140.82,50.12,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-021,"14 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221879,53.338212,69649,-334.98,47.51,Low arrears,3
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-022,"16 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221782,53.3382,78523,0,28.37,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-023,"18 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221668,53.338187,17075,0,46.82,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-024,"20 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221573,53.338181,53585,0,33.97,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-025,"22 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221457,53.338165,61500,9.02,40.38,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-026,"24 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221357,53.338149,82349,0,148.05,Zero balance,2
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-027,"26 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221252,53.338139,68695,19.76,57.54,Credit balance,1
+SCH017,Dodder Bank Cottages,Irishtown,SCH017-028,"28 Dodder Bank Row, Irishtown, Dublin 4",House,-6.221157,53.338135,72647,50.16,59.48,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-001,"1 Seafield Mews, Sandymount, Dublin 4",House,-6.219327,53.331988,57795,32.6,57.02,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-002,"3 Seafield Mews, Sandymount, Dublin 4",House,-6.219307,53.332052,75997,20.99,57.17,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-003,"5 Seafield Mews, Sandymount, Dublin 4",House,-6.219289,53.33211,27465,-198.06,57.4,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-004,"7 Seafield Mews, Sandymount, Dublin 4",House,-6.219264,53.332175,27780,-385.37,102.84,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-005,"9 Seafield Mews, Sandymount, Dublin 4",House,-6.219244,53.332238,34625,70.27,50.58,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-006,"11 Seafield Mews, Sandymount, Dublin 4",House,-6.219232,53.332302,30062,0,98.48,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-007,"13 Seafield Mews, Sandymount, Dublin 4",House,-6.219205,53.332367,96442,0,43.33,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-008,"15 Seafield Mews, Sandymount, Dublin 4",House,-6.219188,53.332422,65614,0,115.78,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-009,"17 Seafield Mews, Sandymount, Dublin 4",House,-6.21917,53.332481,80604,67.9,30.32,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-010,"19 Seafield Mews, Sandymount, Dublin 4",House,-6.219145,53.332552,32189,0,103.47,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-011,"21 Seafield Mews, Sandymount, Dublin 4",House,-6.219137,53.332606,98112,-1044.79,57.69,High arrears,5
+SCH018,Seafield Mews,Sandymount,SCH018-012,"23 Seafield Mews, Sandymount, Dublin 4",House,-6.219113,53.332671,19883,-51.65,36.37,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-013,"25 Seafield Mews, Sandymount, Dublin 4",House,-6.219092,53.332732,56999,0,64.86,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-014,"27 Seafield Mews, Sandymount, Dublin 4",House,-6.219087,53.332792,67975,-50.28,71.66,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-015,"29 Seafield Mews, Sandymount, Dublin 4",House,-6.21906,53.332859,31756,-44.42,56.69,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-016,"31 Seafield Mews, Sandymount, Dublin 4",House,-6.21904,53.332918,76658,0,36.97,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-017,"33 Seafield Mews, Sandymount, Dublin 4",House,-6.219024,53.332979,94657,-398.89,68.79,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-018,"35 Seafield Mews, Sandymount, Dublin 4",House,-6.219007,53.333043,81662,177.75,63.38,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-019,"2 Seafield Mews, Sandymount, Dublin 4",House,-6.218987,53.331952,94832,0,41.28,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-020,"4 Seafield Mews, Sandymount, Dublin 4",House,-6.218971,53.332022,37716,0,64.19,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-021,"6 Seafield Mews, Sandymount, Dublin 4",House,-6.218955,53.332084,60626,34.99,37.43,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-022,"8 Seafield Mews, Sandymount, Dublin 4",House,-6.218939,53.332146,16328,-292.79,50.66,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-023,"10 Seafield Mews, Sandymount, Dublin 4",House,-6.218921,53.332208,52510,-1390.01,47.57,High arrears,5
+SCH018,Seafield Mews,Sandymount,SCH018-024,"12 Seafield Mews, Sandymount, Dublin 4",House,-6.218903,53.332269,65782,0,137.33,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-025,"14 Seafield Mews, Sandymount, Dublin 4",House,-6.218886,53.332326,98241,-42.5,42.97,Low arrears,3
+SCH018,Seafield Mews,Sandymount,SCH018-026,"16 Seafield Mews, Sandymount, Dublin 4",House,-6.218869,53.332395,63546,0,66.43,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-027,"18 Seafield Mews, Sandymount, Dublin 4",House,-6.218843,53.332452,15108,0,48.19,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-028,"20 Seafield Mews, Sandymount, Dublin 4",House,-6.218835,53.332509,58545,137.04,54.14,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-029,"22 Seafield Mews, Sandymount, Dublin 4",House,-6.218811,53.332578,43793,0,94.75,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-030,"24 Seafield Mews, Sandymount, Dublin 4",House,-6.218794,53.332634,69654,9.18,55.92,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-031,"26 Seafield Mews, Sandymount, Dublin 4",House,-6.218781,53.332705,53207,133.06,59.5,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-032,"28 Seafield Mews, Sandymount, Dublin 4",House,-6.218754,53.332763,24566,179.7,70.79,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-033,"30 Seafield Mews, Sandymount, Dublin 4",House,-6.218738,53.332827,93841,158.92,59.29,Credit balance,1
+SCH018,Seafield Mews,Sandymount,SCH018-034,"32 Seafield Mews, Sandymount, Dublin 4",House,-6.21871,53.332885,29083,0,54.35,Zero balance,2
+SCH018,Seafield Mews,Sandymount,SCH018-035,"34 Seafield Mews, Sandymount, Dublin 4",House,-6.218692,53.332942,78602,0,51.8,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-001,"Apartment 1, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221834,53.329981,84097,0,49.12,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-002,"Apartment 2, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221091,53.329964,23938,0,42.76,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-003,"Apartment 3, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.22181,53.329965,95115,0,38.65,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-004,"Apartment 4, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221289,53.330043,88628,7.05,44.57,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-005,"Apartment 5, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221932,53.330033,49223,0,55.46,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-006,"Apartment 6, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221093,53.330039,59052,0,50.49,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-007,"Apartment 7, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221731,53.33006,67210,0,40.57,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-008,"Apartment 8, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.22099,53.330014,37887,0,54.8,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-009,"Apartment 9, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221816,53.32994,52312,-174.66,39.41,Low arrears,3
+SCH019,Strand Gate House,Sandymount,SCH019-010,"Apartment 10, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.220943,53.330041,56804,26.49,88.2,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-011,"Apartment 11, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221974,53.32996,51669,0,57.36,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-012,"Apartment 12, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221039,53.329976,99844,-158.24,35.44,Low arrears,3
+SCH019,Strand Gate House,Sandymount,SCH019-013,"Apartment 13, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221944,53.329938,90514,0,27.48,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-014,"Apartment 14, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.220968,53.330008,26692,60.17,34.03,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-015,"Apartment 15, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221918,53.329955,31931,0,37.45,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-016,"Apartment 16, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221068,53.329941,74035,140.4,121.18,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-017,"Apartment 17, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221772,53.329964,65519,52,53.76,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-018,"Apartment 18, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221158,53.32998,14738,89.93,37,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-019,"Apartment 19, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221931,53.330028,95227,0,46.2,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-020,"Apartment 20, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221007,53.330009,43042,0,85.51,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-021,"Apartment 21, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.222051,53.329944,80606,168.9,67.61,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-022,"Apartment 22, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221268,53.330015,54319,22.44,42.6,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-023,"Apartment 23, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221803,53.329971,72753,0,34.76,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-024,"Apartment 24, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221056,53.329998,93785,0,26.08,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-025,"Apartment 25, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.2219,53.329971,57656,31.42,20,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-026,"Apartment 26, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221017,53.329951,58954,0,28.83,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-027,"Apartment 27, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221906,53.329973,99517,0,54.26,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-028,"Apartment 28, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221049,53.329998,32287,0,58.09,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-029,"Apartment 29, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221806,53.329943,89547,28.38,55.81,Credit balance,1
+SCH019,Strand Gate House,Sandymount,SCH019-030,"Apartment 30, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221168,53.330012,46947,0,43.1,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-031,"Apartment 31, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.222083,53.329975,35999,0,53.98,Zero balance,2
+SCH019,Strand Gate House,Sandymount,SCH019-032,"Apartment 32, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221246,53.329954,28250,-17.61,34.24,Low arrears,3
+SCH019,Strand Gate House,Sandymount,SCH019-033,"Apartment 33, Block A, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221979,53.329978,73858,-186.96,27.87,Low arrears,3
+SCH019,Strand Gate House,Sandymount,SCH019-034,"Apartment 34, Block B, Strand Gate House, Marram Close, Sandymount, Dublin 4",Apartment,-6.221331,53.330031,25565,-25.94,42.87,Low arrears,3
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-001,"1 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32925,53.33328,49620,0,48.79,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-002,"2 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.329125,53.333285,15418,0,64.03,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-003,"3 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.329,53.33329,54361,0,58.56,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-004,"4 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328875,53.333295,21648,-18.42,42.6,Low arrears,3
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-005,"5 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32875,53.3333,40594,0,42.78,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-006,"6 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328625,53.333305,74405,150.75,54.66,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-007,"7 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.3285,53.33331,64020,0,52.61,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-008,"8 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328375,53.333315,93397,0,57.78,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-009,"9 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32825,53.33332,15904,55.45,52.89,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-010,"10 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328125,53.333325,51641,0,64.25,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-011,"11 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328,53.33333,35191,-74.49,39.7,Low arrears,3
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-012,"12 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.327875,53.333335,24861,0,43.18,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-013,"13 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32775,53.33334,46189,0,38.67,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-014,"14 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.327625,53.333345,67637,0,45.18,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-015,"15 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.3275,53.33335,25376,0,106.58,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-016,"16 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32923,53.333406,50126,-637.13,36.31,Moderate arrears,4
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-017,"17 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.329105,53.333411,99610,26.28,24.78,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-018,"18 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32898,53.333416,32478,-56.25,43.76,Low arrears,3
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-019,"19 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328855,53.333421,12619,92.92,119.56,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-020,"20 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32873,53.333426,36187,0,63.45,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-021,"21 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328605,53.333431,67857,-104.51,55.61,Low arrears,3
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-022,"22 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32848,53.333436,77302,15.48,56.57,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-023,"23 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328355,53.333441,12913,59.81,92.3,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-024,"24 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32823,53.333446,61810,0,34.53,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-025,"25 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.328105,53.333451,46969,0,56.78,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-026,"26 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32798,53.333456,74679,0,58.42,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-027,"27 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.327855,53.333461,51124,16.84,51.49,Credit balance,1
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-028,"28 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32773,53.333466,87832,0,76.04,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-029,"29 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.327605,53.333471,69762,0,77.18,Zero balance,2
+SCH020,Blackhorse Gardens,Blackhorse,SCH020-030,"30 Blackhorse Gardens (fictional), Blackhorse, Dublin 8",House,-6.32748,53.333476,81889,0,46.73,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-001,"Apartment 1, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275314,53.312165,11660,10.7,51.57,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-002,"Apartment 2, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274967,53.312203,86174,0,46.95,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-003,"Apartment 3, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275396,53.312167,22895,0,77.66,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-004,"Apartment 4, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275013,53.312217,76473,0,53.1,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-005,"Apartment 5, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275404,53.312233,61611,38.47,99.45,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-006,"Apartment 6, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274999,53.312161,99167,0,115.85,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-007,"Apartment 7, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275346,53.312185,52804,55.37,20,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-008,"Apartment 8, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274968,53.312174,77111,-1711.15,57.91,High arrears,5
+SCH021,Rathgar Court,Rathgar,SCH021-009,"Apartment 9, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27531,53.312228,20478,35.26,32.18,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-010,"Apartment 10, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274892,53.31215,10936,-1162.99,41.12,High arrears,5
+SCH021,Rathgar Court,Rathgar,SCH021-011,"Apartment 11, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275305,53.312176,69036,0,53.47,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-012,"Apartment 12, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274892,53.312245,73155,0,60.67,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-013,"Apartment 13, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275306,53.312193,55535,-62.51,48.18,Low arrears,3
+SCH021,Rathgar Court,Rathgar,SCH021-014,"Apartment 14, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274966,53.312243,36931,0,147.38,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-015,"Apartment 15, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275301,53.312223,37994,0,37.06,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-016,"Apartment 16, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274893,53.312174,12562,0,63.66,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-017,"Apartment 17, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27531,53.312193,70291,99.06,51.11,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-018,"Apartment 18, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274999,53.31221,30325,30.01,49.06,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-019,"Apartment 19, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275401,53.312191,98063,0,33.36,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-020,"Apartment 20, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274908,53.312227,62541,0,49.18,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-021,"Apartment 21, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27529,53.312195,71205,0,108.48,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-022,"Apartment 22, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274987,53.312168,26017,-300.89,53,Low arrears,3
+SCH021,Rathgar Court,Rathgar,SCH021-023,"Apartment 23, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275346,53.31222,98185,-74.31,47.76,Low arrears,3
+SCH021,Rathgar Court,Rathgar,SCH021-024,"Apartment 24, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274929,53.312158,74816,0,105.69,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-025,"Apartment 25, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275349,53.312187,27563,0,46.08,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-026,"Apartment 26, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274966,53.312243,99740,86.84,61.55,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-027,"Apartment 27, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275405,53.312218,47903,21.62,45.48,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-028,"Apartment 28, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274908,53.312204,31017,0,62.9,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-029,"Apartment 29, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275307,53.312195,23575,0,46.46,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-030,"Apartment 30, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274981,53.312216,48585,0,36.96,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-031,"Apartment 31, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27538,53.312206,29157,0,51.13,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-032,"Apartment 32, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275013,53.312231,81129,0,50.25,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-033,"Apartment 33, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275344,53.312155,75518,0,34.76,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-034,"Apartment 34, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274991,53.31219,44451,0,54.44,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-035,"Apartment 35, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.275296,53.312164,56215,0,116.24,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-036,"Apartment 36, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274885,53.312166,93587,0,158.22,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-037,"Apartment 37, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27541,53.312201,97456,-23.11,46.3,Low arrears,3
+SCH021,Rathgar Court,Rathgar,SCH021-038,"Apartment 38, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274972,53.312194,92320,0,92.51,Zero balance,2
+SCH021,Rathgar Court,Rathgar,SCH021-039,"Apartment 39, Block A, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.27533,53.312181,36167,85.92,66.71,Credit balance,1
+SCH021,Rathgar Court,Rathgar,SCH021-040,"Apartment 40, Block B, Rathgar Court (fictional), Rathgar, Dublin 6",Apartment,-6.274923,53.312195,74036,33.99,40.98,Credit balance,1
+SCH022,Finglas Single Property 01,Finglas,SCH022-001,"Fictional single property 01, Finglas, Dublin 11",House,-6.304,53.3904,97513,-388.18,57.16,Low arrears,3
+SCH023,Ballygall Single Property 02,Ballygall,SCH023-001,"Fictional single property 02, Ballygall, Dublin 11",House,-6.2885,53.3895,23295,-104.17,63.55,Low arrears,3
+SCH024,Glasnevin Single Property 03,Glasnevin,SCH024-001,"Fictional single property 03, Glasnevin, Dublin 9",House,-6.2772,53.376,94690,263.65,45.34,Credit balance,1
+SCH025,Drumcondra Single Property 04,Drumcondra,SCH025-001,"Fictional single property 04, Drumcondra, Dublin 9",House,-6.2518,53.3704,78048,-104.92,86.35,Low arrears,3
+SCH026,Whitehall Single Property 05,Whitehall,SCH026-001,"Fictional single property 05, Whitehall, Dublin 9",House,-6.251,53.3824,19747,-92.04,61.55,Low arrears,3
+SCH027,Beaumont Single Property 06,Beaumont,SCH027-001,"Fictional single property 06, Beaumont, Dublin 9",House,-6.24,53.3862,77563,-0.69,71.19,Low arrears,3
+SCH028,Artane Single Property 07,Artane,SCH028-001,"Fictional single property 07, Artane, Dublin 5",House,-6.2187,53.3833,70159,26.49,83.42,Credit balance,1
+SCH029,Donnycarney Single Property 08,Donnycarney,SCH029-001,"Fictional single property 08, Donnycarney, Dublin 5",House,-6.2315,53.3745,18159,-212.77,61.39,Low arrears,3
+SCH030,Raheny Single Property 09,Raheny,SCH030-001,"Fictional single property 09, Raheny, Dublin 5",House,-6.1798,53.3817,84986,0,64.85,Zero balance,2
+SCH031,Kilbarrack Single Property 10,Kilbarrack,SCH031-001,"Fictional single property 10, Kilbarrack, Dublin 5",House,-6.1575,53.3885,83175,0,23.97,Zero balance,2
+SCH032,Cabra Single Property 11,Cabra,SCH032-001,"Fictional single property 11, Cabra, Dublin 7",House,-6.29,53.3655,47090,-423.55,23.74,Low arrears,3
+SCH033,Phibsborough Single Property 12,Phibsborough,SCH033-001,"Fictional single property 12, Phibsborough, Dublin 7",House,-6.2721,53.3599,52599,0,53.8,Zero balance,2
+SCH034,Stoneybatter Single Property 13,Stoneybatter,SCH034-001,"Fictional single property 13, Stoneybatter, Dublin 7",House,-6.2864,53.3533,40552,25.86,56.95,Credit balance,1
+SCH035,Smithfield Single Property 14,Smithfield,SCH035-001,"Fictional single property 14, Smithfield, Dublin 7",House,-6.2797,53.3477,76879,0,43.05,Zero balance,2
+SCH036,North Strand Single Property 15,North Strand,SCH036-001,"Fictional single property 15, North Strand, Dublin 3",House,-6.2416,53.3582,66246,168.86,51.92,Credit balance,1
+SCH037,East Wall Single Property 16,East Wall,SCH037-001,"Fictional single property 16, East Wall, Dublin 3",House,-6.2318,53.3546,78012,0,34.73,Zero balance,2
+SCH038,Fairview Single Property 17,Fairview,SCH038-001,"Fictional single property 17, Fairview, Dublin 3",House,-6.2335,53.365,76547,-76.12,62.33,Low arrears,3
+SCH039,Clontarf Single Property 18,Clontarf,SCH039-001,"Fictional single property 18, Clontarf, Dublin 3",House,-6.2056,53.363,49758,0,40.23,Zero balance,2
+SCH040,Ballybough Single Property 19,Ballybough,SCH040-001,"Fictional single property 19, Ballybough, Dublin 3",House,-6.2485,53.362,17603,35.23,84.29,Credit balance,1
+SCH041,Ballyfermot Single Property 20,Ballyfermot,SCH041-001,"Fictional single property 20, Ballyfermot, Dublin 10",House,-6.355,53.3423,28370,0,62.85,Zero balance,2
+SCH042,Cherry Orchard Single Property 21,Cherry Orchard,SCH042-001,"Fictional single property 21, Cherry Orchard, Dublin 10",House,-6.3772,53.34,43896,133.32,41.92,Credit balance,1
+SCH043,Inchicore Single Property 22,Inchicore,SCH043-001,"Fictional single property 22, Inchicore, Dublin 8",House,-6.3155,53.3413,69981,-278.76,47.83,Low arrears,3
+SCH044,Kilmainham Single Property 23,Kilmainham,SCH044-001,"Fictional single property 23, Kilmainham, Dublin 8",House,-6.3061,53.3435,10727,-239,86.32,Low arrears,3
+SCH045,The Liberties Single Property 24,The Liberties,SCH045-001,"Fictional single property 24, The Liberties, Dublin 8",House,-6.2823,53.3402,27368,19.77,41.87,Credit balance,1
+SCH046,Crumlin Single Property 25,Crumlin,SCH046-001,"Fictional single property 25, Crumlin, Dublin 12",House,-6.3092,53.3277,89275,14.62,62.91,Credit balance,1
+SCH047,Drimnagh Single Property 26,Drimnagh,SCH047-001,"Fictional single property 26, Drimnagh, Dublin 12",House,-6.3191,53.333,34132,13.4,46.35,Credit balance,1
+SCH048,Kimmage Single Property 27,Kimmage,SCH048-001,"Fictional single property 27, Kimmage, Dublin 12",House,-6.2992,53.3195,22541,0,46.92,Zero balance,2
+SCH049,Dolphins Barn Single Property 28,Dolphins Barn,SCH049-001,"Fictional single property 28, Dolphins Barn, Dublin 8",House,-6.2917,53.3324,41928,24.93,28.86,Credit balance,1
+SCH050,Ringsend Single Property 29,Ringsend,SCH050-001,"Fictional single property 29, Ringsend, Dublin 4",House,-6.2262,53.3395,50207,0,74.82,Zero balance,2
+SCH051,Irishtown Single Property 30,Irishtown,SCH051-001,"Fictional single property 30, Irishtown, Dublin 4",House,-6.2201,53.3375,82327,0,33.94,Zero balance,2
+SCH052,Sandymount Single Property 31,Sandymount,SCH052-001,"Fictional single property 31, Sandymount, Dublin 4",House,-6.222,53.3301,38201,47.44,42.39,Credit balance,1
