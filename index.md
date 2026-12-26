@@ -39,49 +39,12 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 </a></center>
 <br>
 
-<br><p>Next we will correlate the Index with tenant arrears. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
+<br>Next we will correlate the Index with tenant arrears. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.
 <br>
 
-<table class="data-table">
-  <thead>
-    <tr>
-      <th>Data Field</th>
-      <th>Description and Statistics</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current Balance</td>
-      <td>
-        149 properties (23%) are in arrears, with negative
-        balances ranging from -0.04 to -1,853.26.
-        Total arrears amount to -41,192.87.
-        323 properties (50%) have a zero balance (0.00),
-        while 175 properties (27%) are in credit,
-        with credit balances of up to 337.63.
-      </td>
-    </tr>
-    <tr>
-      <td>Account Reference</td>
-      <td>
-        Unique five-digit account reference numbers.
-        Every property has its own reference number,
-        with no duplicates.
-      </td>
-    </tr>
-    <tr>
-      <td>Current Rent (Gross)</td>
-      <td>
-        Weekly rents range from 20.00 to 158.22,
-        with a median of 51.41.
-        87% of properties have weekly rents between
-        20.00 and 80.00.
-        23 properties have weekly rents above 120.00.
-        No weekly rents reach 160.00.
-      </td>
-    </tr>
-  </tbody>
-</table><br>
+Currently 149 properties (23%) are in arrears, with negative balances ranging from -0.04 to -1,853.26. 323 properties (50%) have a zero balance (0.00),  
+while 175 properties (27%) are in credit, with credit balances of up to 337.63.
+<br>
 
 In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation Index for our DCC schemes:
 <center><a href="images/Pobal-Arrears.png" target="_blank">
@@ -108,10 +71,10 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
 <div style="text-align: justify">
 <p>Using publicly available water-quality datasets from Uisce Éireann and the Environmental Protection Agency, I looked at local drinking-water quality across Riverfall's schemes.</p>
    
-<p>I went to the <a href="https://www.water.ie/open-data">Open Data</a> section of Uisce Éireann's (Irish Water) web site and downloaded a PDF of their Q1 2026 Public Water Supply Zone Information (see raw data <a href="https://water.widen.net/view/pdf/use17tawmb/Q1-2026-Public-Water-Supply-Zone-Information.xlsx?u=oephrt">here</a>). I used Copilot to cross-check Riverfall's housing schemes against the relevant Water Supply Zones to generate longitude and latitude coordinate pairs based on location data.</p>
+<p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's Irish Water Supply Zones, imported it into QGIS and applied to my Dublin City Council boundary map.</p>
 </div>
 <br>
-<center><img src="images/HMDBcopertina.png"/></center>
+<center><img src="images/.png"/></center>
 <br>
 
 ---
