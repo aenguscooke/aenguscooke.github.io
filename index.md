@@ -72,9 +72,8 @@ In QGIS, I created a map layer of arrears data to our map of the Pobal Deprivati
    
 <p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants.</p>
 </div>
-<br>
 
-Our five DCC Water Supply Zones have different borders from the DCC Committee Area Boundaries featured in the maps we've been looking at above:
+<p>The five DCC Water Supply Zones have different borders from the DCC Committee Area Boundaries featured in the maps we've been looking at above:</p>
 <center><a href="images/DCC-WSZ.png" target="_blank">
    <img src="images/DCC-WSZ.png" alt="Dublin Map" width="500">
 </a></center>
