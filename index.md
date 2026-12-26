@@ -109,7 +109,7 @@ In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation
 <p>Using publicly available water-quality datasets from Uisce Éireann and the Environmental Protection Agency, I looked at local drinking-water quality across Riverfall's schemes.</p>
 <br>
    
-<p>I went to the a href="https://www.water.ie/open-data">Open Data</a> section of Uisce Éireann's (Irish Water) web site and downloaded a PDF of their Q1 2026 Public Water Supply Zone Information (see raw data <a href="https://water.widen.net/view/pdf/use17tawmb/Q1-2026-Public-Water-Supply-Zone-Information.xlsx?u=oephrt">here</a>). I used Copilot to cross-check this against a list Riverfall Housing Schemes to obtain the relevant Water Supply Zones only.</p>
+<p>I went to the <a href="https://www.water.ie/open-data">Open Data</a> section of Uisce Éireann's (Irish Water) web site and downloaded a PDF of their Q1 2026 Public Water Supply Zone Information (see raw data <a href="https://water.widen.net/view/pdf/use17tawmb/Q1-2026-Public-Water-Supply-Zone-Information.xlsx?u=oephrt">here</a>). I used Copilot to cross-check this against a list Riverfall Housing Schemes to obtain the relevant Water Supply Zones and generate longitude and latitude coordinate pairs based on location data.</p>
 </div>
 <br>
 <center><img src="images/HMDBcopertina.png"/></center>
