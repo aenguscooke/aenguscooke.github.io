@@ -39,7 +39,8 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 </a></center>
 <br>
 
-<p>I used Copilot to generate arrears data for Riverfall tenant households. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
+<br>
+<p>The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.</p>
 <br>
 
 
