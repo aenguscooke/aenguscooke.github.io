@@ -42,11 +42,10 @@ I used QGIS to create a map showing coordinates of Riverfall's housing schemes:
 <br>Next we will correlate the Index with tenant arrears. The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.
 <br>
 
-Currently 149 properties (23%) are in arrears, with negative balances ranging from -0.04 to -1,853.26. 323 properties (50%) have a zero balance (0.00),  
-while 175 properties (27%) are in credit, with credit balances of up to 337.63.
+Currently 149 properties (23%) are in arrears, with negative balances ranging from -0.04 to -1,853.26. 323 properties (50%) have a zero balance (0.00), while 175 properties (27%) are in credit, with credit balances of up to 337.63.
 <br>
 
-In QGIS, I added a map layer of arrears data to our map of the Pobal Deprivation Index for our DCC schemes:
+In QGIS, I created a map layer of arrears data to our map of the Pobal Deprivation Index for our DCC schemes:
 <center><a href="images/Pobal-Arrears.png" target="_blank">
    <img src="images/Pobal-Arrears.png" alt="Dublin Map" width="500">
 </a></center><br>
