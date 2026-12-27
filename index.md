@@ -41,7 +41,6 @@
 The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Riverfall-AHB-Housing-Arrears-Data.csv">here</a>.
 
 <p>Currently 149 properties (23%) are in arrears, with negative balances ranging from -0.04 to -1,853.26. 323 properties (50%) have a zero balance (0.00), while 175 properties (27%) are in credit, with credit balances of up to 337.63.</p>
-<br>
 
 In QGIS, I created a map layer of arrears data to combine with the map layer of the Pobal Deprivation Index for our DCC schemes:
 <center><a href="images/Pobal-Arrears.png" target="_blank">
