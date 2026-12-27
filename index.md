@@ -73,7 +73,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 </a></center>
 <br>
 
-This map layer I created from CSV data uses a graduated scale to measure Coliform bacteria exceedances in Irish drinking water samples:
+<p>This map layer I created from CSV data uses a graduated scale to measure Coliform bacteria exceedances in Irish drinking water samples:</p>
 <center><a href="images/DCC-WSZ-Colif.png" target="_blank">
    <img src="images/DCC-WSZ-Colif.png" alt="Dublin Map" width="500">
 </a></center>
