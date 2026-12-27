@@ -79,7 +79,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 </a></center>
 <p>Samples out of 100 are used so an exceedance of 2 is a 2% exceedance rate</p>
 
-<p>This map layer gives lead exceendances in our DCC Water Supply Zones:</p>
+<p>This map layer gives lead exceendances in Irish drinking water samples:</p>
 <center><a href="images/DCC-WSZ-Lead.png" target="_blank">
    <img src="images/DCC-WSZ-Lead.png" alt="Dublin Map" width="500">
 </a></center><br>
