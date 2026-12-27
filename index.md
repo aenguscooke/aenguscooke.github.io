@@ -60,7 +60,6 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
    <img src="images/Drimnagh-Scheme.png" alt="Dublin Map" width="500">
 </a></center><br>
 
-
 ---
 ## Water Quality and Safety Monitoring
 
@@ -72,7 +71,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the <a href="https://eparesearch.epa.ie/safer/downloadCheck.jsp?isoID=20267&rID=72026&atID=2284147">EPA's 2025 drinking water monitoring statistics</a> which give median measurements for lead, iron, nitrates, E. coli and other potential water contaminants, of which there are 26 in total across the five zones.</p>
 </div>
 
-<p>The five DCC Water Supply Zones have different borders from the DCC Committee Area Boundaries featured in the maps we've been looking at above:</p>
+<p>The five DCC Water Supply Zones have different borders from the five DCC Committee Area Boundaries featured in the maps we've been looking at above:</p>
 <center><a href="images/DCC-WSZ.png" target="_blank">
    <img src="images/DCC-WSZ.png" alt="Dublin Map" width="500">
 </a></center>
