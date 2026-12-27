@@ -24,7 +24,9 @@
 <div style="text-align: justify">
 <p>Rent arrears and tenant vulnerability can be closely connected. Riverfall's Tenancy Sustainment function supports tenants who are at risk of homelessness or tenancy breakdown.</p>
 
-<p>For this project I am examining the correlation between the Pobal HP (Haase–Pratschke) Deprivation Index and our tenants' household arrears figures in order to identify potentially vulnerable tenants. Riverfall's identification of vulnerable tenants is not data-driven as such, as we take a person-centred approach, relying on the discernment and judgement of our Tenancy Sustainment Officer. However data analysis can be helpful and illustrative in identifying patterns of vulnerability and highlighting areas to investigate.</p>
+<p>For this project I am examining the correlation between the Pobal HP (Haase–Pratschke) Deprivation Index and our tenants' household arrears figures in order to identify potentially vulnerable tenants.</p>
+
+<p>Riverfall's identification of vulnerable tenants is not data-driven as such, as we take a person-centred approach, relying on the discernment and judgement of our Tenancy Sustainment Officer. However data analysis can be helpful and illustrative in identifying patterns of vulnerability and highlighting areas to investigate.</p>
    
 <p>Pobal was established in 1992 by the Irish Government to support communities and local agencies in their work to achieve social inclusion and support community development. The Pobal HP Deprivation Index (which can be downloaded as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
