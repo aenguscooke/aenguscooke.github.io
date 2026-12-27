@@ -8,7 +8,6 @@
    
 <p>Riverfall has 678 properties divided between 21 housing and apartment schemes and 31 one-off housing and apartment schemes. These properties are dispersed throughout the Dublin City Council area in an almost equal split between houses and apartments.</p>
 
-
 <p>The CSV dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>.</p>
 
 <p>I used QGIS to create a map showing coordinates of Riverfall's housing schemes:</p>
@@ -33,7 +32,7 @@
    
 <p>The Pobal HP Deprivation Index (which can be downloaded as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
-<p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes are on the scale from Affluent to Very Disadvantaged:</p></div>
+<p>I have imported theDeprivation Index map (downloaded from <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>) into QGIS to create a data visualisation of where Riverfall's DCC housing schemes are placed on the scale from Affluent to Very Disadvantaged:</p></div>
 
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
