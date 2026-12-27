@@ -11,13 +11,12 @@
 
 <p>The CSV dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>.</p>
 
-<p>Note: Click on the maps, or open them in a new tab, to see enlarged versions.</p> 
-
 <p>I used QGIS to create a map showing coordinates of Riverfall's housing schemes:</p>
 </div>
 <center><a href="images/DCCMap.png" target="_blank">
    <img src="images/DCCMap.png" alt="Dublin Map" width="500">
-</a></center><br>
+</a></center>
+<p>Note: Click on the maps, or open them in a new tab, to see enlarged versions.</p> <br>
 
 ---
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants in Arrears
