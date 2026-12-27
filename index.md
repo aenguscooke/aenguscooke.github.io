@@ -15,8 +15,8 @@
 </div>
 <center><a href="images/DCCMap.png" target="_blank">
    <img src="images/DCCMap.png" alt="Dublin Map" width="500">
-</a></center>
-<p>Note: Click on the maps, or open them in a new tab, to enlarge.</p> <br>
+</a></center><p></p>
+<p>Note: Click on the maps, or open them in a new tab, to enlarge.</p>
 
 ---
 ## Tenancy Sustainment: Identifying Potentially Vulnerable Tenants in Arrears
