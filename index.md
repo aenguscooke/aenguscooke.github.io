@@ -4,7 +4,7 @@
 ## Introduction
 
 <div style="text-align: justify">
-<p>This portfolio uses simulated data created for a fictional AHB called Riverfall Approved Housing Body for the purpose of visualising the geographical distribution of housing estates and properties and to test various hypotheses. I used AI (Copilot) to generate synthetic property addresses, housing scheme placenames, longitude and latitude coordinates, arrears figures and other information.</p>
+<p>This portfolio uses simulated data created for a fictional AHB called Riverfall Approved Housing Body for the purpose of visualising the geographical distribution of housing estates and properties and to test various hypotheses. I used AI (Copilot) to generate synthetic property addresses, housing scheme names, longitude and latitude coordinates, arrears figures and other information.</p>
    
 <p>Riverfall has 678 properties divided between 21 housing and apartment schemes and 31 one-off housing and apartment schemes. These properties are dispersed throughout the Dublin City Council area in an almost equal split between houses and apartments.</p>
 
