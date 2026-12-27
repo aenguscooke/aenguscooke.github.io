@@ -82,9 +82,9 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <p>This map layer gives a scale of lead exceendances in Irish drinking water samples:</p>
 <center><a href="images/DCC-WSZ-Lead.png" target="_blank">
    <img src="images/DCC-WSZ-Lead.png" alt="Dublin Map" width="500">
-</a></center>
+</a></center><p></p>
 
-<p>We can observe that in DCC Zone 1 Ballymore the lead exceedance rate could be as high as 3% in some properties. This could be a useful indicator should Riverfall be considering purchasing older housing stock in this area. Riverfall's Asset Management team should examine older plumbing installations and lead service connections for possible water contamination as part of their Pre-Acquisition Risk Assessment.</p><br>
+<p>We can observe that in DCC Zone 1 Ballymore the lead exceedance rate could be as high as 3% in some properties. This could be a useful indicator should Riverfall be considering purchasing older housing stock in this area. Riverfall's Asset Management team should examine older plumbing installations and lead service connections for possible water contamination as part of their Pre-Acquisition Risk Assessment.</p>
 
 ---
 ### CXR-ACGAN: Auxiliary Classifier GAN for Chest X-Ray Images Generation
