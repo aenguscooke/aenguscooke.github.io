@@ -45,7 +45,7 @@ The CSV dataset for Riverfall's tenant arrears can be downloaded <a href="csv/Ri
 In QGIS, I created a map layer of arrears data to combine with the map layer of the Pobal Deprivation Index for our DCC schemes:
 <center><a href="images/Pobal-Arrears.png" target="_blank">
    <img src="images/Pobal-Arrears.png" alt="Dublin Map" width="500">
-</a></center><br>
+</a></center>
 
 <p>At a glance, we can observe that some of Riverfall's tenants, living within Disadvantaged areas, are in high arrears.</p>
 <p>We have map coordinates for all our property addresses, so we can look for patterns at a granular level. If we zoom in on our two schemes in Cherry Orchard, we can observe multiple tenants in high arrears, moderate arrears and low arrears:</p>
