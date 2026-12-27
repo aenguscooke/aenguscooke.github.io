@@ -33,7 +33,6 @@
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
 </a></center>
-<br>
 
 <br>Next we will cross-check the Index with tenant arrears to look for correlations.<br>
 
