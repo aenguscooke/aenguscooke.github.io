@@ -96,15 +96,16 @@ _Key Skills: Copilot, Excel_
 
 <p>I am using negative (red) and positive (green) scoring based on the following criteria
 
-Maintenance costs: simulated annual maintenance cost ≥ €1,200 per unit.
-Repeat repairs: simulated repeat-repair rate ≥ 12%.
-Tenant complaints: simulated ≥ 15 complaints per 100 units.
-Rent arrears: ≥ 25% of units have a balance classified as Low, Moderate or High arrears in the supplied file.
-Outstanding compliance actions: simulated ≥ 3 overdue actions per scheme.
+<ul>
+<li>Maintenance costs: simulated annual maintenance cost ≥ €1,200 per unit.</li>
+<li>Repeat repairs: simulated repeat-repair rate ≥ 12%.</li>
+<li>Tenant complaints: simulated ≥ 15 complaints per 100 units.</li>
+<li>Rent arrears: ≥ 25% of units have a balance classified as Low, Moderate or High arrears.</li>
+<li>Outstanding compliance actions: simulated ≥ 3 overdue actions per scheme.</li></ul>
    </p>
 </div>
 <br>
-<center><img src="images/CXR-ACGAN - Example.png"/></center>
+<center><img src="images/.png"/></center>
 <br>
 
 ---
