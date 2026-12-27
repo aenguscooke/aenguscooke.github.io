@@ -77,7 +77,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <center><a href="images/DCC-WSZ-Colif.png" target="_blank">
    <img src="images/DCC-WSZ-Colif.png" alt="Dublin Map" width="500">
 </a></center>
-<p>Samples out of 100 are used so an exceedance rate of 2 is a 2% exceedance rate</p>
+<p>Samples out of 100 are used so an exceedance of 2 is a 2% exceedance rate</p>
 
 <p></p>
 
