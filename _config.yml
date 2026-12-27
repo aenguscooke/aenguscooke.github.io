@@ -1,11 +1,12 @@
-title: <p align="center"> <span style="font-family: sans-serif;">Aengus Cooke</span> </p>
+title: "Aengus Cooke"
 
 logo: "/images/picture.png?raw=true"
 
 description:
+  <p align="center">  Dublin, Ireland</p>
   <p align="center">
-  Dublin, Ireland</p>
-  <p align="center"><a href="https://www.linkedin.com/aenguscooke/">LinkedIn</a></p>
+  <a href="https://www.linkedin.com/aenguscooke/">LinkedIn</a>
+  </p>
   
   <p align="justify">Data Scientist with 10+ years of experience in Approved Housing Bodies, Development Agencies and Construction Firms, specializing in AI, compliance and administration.
   <br><br>
