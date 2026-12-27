@@ -92,9 +92,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 
 <p>Riverfall's Asset Management team should examine older plumbing installations and lead service connections for possible water contamination as part of their Pre-Acquisition Risk Assessment.</p>
 
-<p>Continuing this analysis, I used Excel functions to look for statistical correlations with the elevated lead levels in DCC Zone 1. I found that on one sampling date (23rd June 2025) there were elevated levels of turbidity (15.6 NTU), iron (1,302 µg/L) and colour (25 Hazen).
-   
-<p>The three results in tandem, and with high lead exceedances also, suggest a potential water-quality event such as corrosion. This merits further investigation.</p>
+<p>Continuing this analysis, I used Excel functions to look for statistical correlations with the elevated lead levels in DCC Zone 1. I found that on one sampling date (23rd June 2025) there were elevated levels of turbidity (15.6 NTU), iron (1,302 µg/L) and colour (25 Hazen). This suggests a potential water-quality event such as corrosion. It merits further investigation.</p>
 
 Note: Turbidity measures the cloudiness of water caused by suspended particles. The compliance limit is 4 NTU so 15.6 NTU is 3.9 times the limit.</p>
 
