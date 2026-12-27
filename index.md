@@ -87,17 +87,21 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <p>We can observe that in DCC Zone 1 Ballymore the lead exceedance rate could be as high as 3% in some properties. This could be a useful indicator should Riverfall be considering purchasing older housing stock in this area. Riverfall's Asset Management team should examine older plumbing installations and lead service connections for possible water contamination as part of their Pre-Acquisition Risk Assessment.</p>
 
 ---
-### CXR-ACGAN: Auxiliary Classifier GAN for Chest X-Ray Images Generation
+## Multivariate risk analysis of larger schemes
 
-[![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/giocoal/CXR-ACGAN-chest-xray-generator-covid19-pneumonia)
-[![Open PDF](https://img.shields.io/badge/PDF-View%20Slides%20PDF-red?logo=adobe-acrobat-reader)](https://www.slideshare.net/Giorgio469575/cxracgan-auxiliary-classifier-gan-for-conditional-generation-of-chest-xray-images-pneumonia-covid19-and-healthy-patients-255905299)
-
-_Key Skills: Python (TensorFlow, Keras, OpenCV), Image Generation, Medical Imaging, AC-GAN, Data Augmentation_
+_Key Skills: Copilot, Excel_
 
 <div style="text-align: justify">
-<b>CXR-ACGAN</b>: Auxiliary Classifier GAN (AC-GAN) for <b>Chest X-Ray</b> (CXR) Images Generation (<b>Pneumonia, COVID-19 and healthy</b> patients) for the purpose of <b>data augmentation</b>. Implemented in TensorFlow, trained on COVIDx CXR-3 dataset.
-<br> <br>
-The main objective was to train an <b>Auxiliary Classifier GAN</b> (AC-GAN) to obtain a model for the <b>conditional synthesis</b> of chest radiographs of healthy patients, patients with COVID-19 and patients with non-COVID-19 pneumonia. Additionally, we used the trained GAN to perform <b>data augmentation on the unbalanced COVIDx dataset</b>, generatively balancing minority classes, and possibly improving the performance of some classifiers.
+<p>Using simulated data, I am cross-referencing five risk factors for Riverfall's 21 larger schemes in order to do a multivariate correlation analysis. Housing, Property and Compliance factors are viewed together to get a holistic picture of scheme dysfunction where it occurs. The five risk factors are: Maintenance costs,	Repeat repairs, Tenant complaints, Rent arrears, Outstanding compliance actions.</p>
+
+<p>I am using negative (red) and positive (green) scoring based on the following criteria
+
+Maintenance costs: simulated annual maintenance cost ≥ €1,200 per unit.
+Repeat repairs: simulated repeat-repair rate ≥ 12%.
+Tenant complaints: simulated ≥ 15 complaints per 100 units.
+Rent arrears: ≥ 25% of units have a balance classified as Low, Moderate or High arrears in the supplied file.
+Outstanding compliance actions: simulated ≥ 3 overdue actions per scheme.
+   </p>
 </div>
 <br>
 <center><img src="images/CXR-ACGAN - Example.png"/></center>
