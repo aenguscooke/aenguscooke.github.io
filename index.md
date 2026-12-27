@@ -52,7 +52,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
    <img src="images/Cherry-Orchard-Schemes.png" alt="Dublin Map" width="500">
 </a></center><p></p>
 
-<p>Similarly, if we look at our scheme in Drimnagh we can observe multiple tenants are in arrears:</p>  
+<p>Similarly, if we look at our scheme in Drimnagh we can observe that multiple tenants are in arrears:</p>  
 <center><a href="images/Drimnagh-Scheme.png" target="_blank">
    <img src="images/Drimnagh-Scheme.png" alt="Dublin Map" width="500">
 </a></center><br>
