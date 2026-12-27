@@ -8,7 +8,7 @@
    
 <p>Riverfall has 678 properties divided between 21 housing and apartment schemes and 31 one-off housing and apartment schemes. These properties are dispersed throughout the Dublin City Council area in an almost equal split between houses and apartments. The CSV dataset for Riverfall's property schemes can be downloaded <a href="csv/Riverfall-AHB-Housing-Scheme-Data.csv">here</a>.</p>
 
-<p>Note: Click on maps, or open them in a new tab, to see enlarged versions.</p> 
+<p>Note: Click on the maps, or open them in a new tab, to see enlarged versions.</p> 
 
 <p>I used QGIS to create a map showing coordinates of Riverfall's housing schemes:</p>
 </div>
