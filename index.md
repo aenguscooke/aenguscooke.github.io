@@ -62,9 +62,9 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <i>Key Skills: QGIS, Copilot, Excel</i>
 
 <div style="text-align: justify">
-<p>Using publicly available datasets from Uisce Éireann (Irish Water) and the Environmental Protection Agency, it is possible to examine drinking water quality across Riverfall's schemes.</p>
+<p>Using publicly available datasets from Uisce Éireann (Irish Water) and the Environmental Protection Agency (EPA), it is possible to examine drinking water quality across Riverfall's schemes.</p>
    
-<p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants.</p>
+<p>I downloaded a <a href="https://services2.arcgis.com/OqejhVam51LdtxGa/ArcGIS/rest/services/watersupplyzonesDWQ_DeptView/FeatureServer">map layer</a> of Uisce Eireann's five Dublin City water supply zones and imported it into QGIS. I then created separate map layers based on the EPA's 2025 drinking water monitoring statistics which give median measurements for lead, iron, nitrates, E. coli and other potential pollutants, of which there are 26 in total.</p>
 </div>
 
 <p>The five DCC Water Supply Zones have different borders from the DCC Committee Area Boundaries featured in the maps we've been looking at above:</p>
@@ -72,6 +72,14 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
    <img src="images/DCC-WSZ.png" alt="Dublin Map" width="500">
 </a></center>
 <br>
+
+This map layer I created from CSV data uses a graduated scale to measure Coliform bacteria exceedances in Irish drinking water samples:
+<center><a href="images/DCC-WSZ-Colif.png" target="_blank">
+   <img src="images/DCC-WSZ-Colif.png" alt="Dublin Map" width="500">
+</a></center>
+<p>Samples out of 100 are used so an exceedance rate of 2 is a 2% exceedance rate</p>
+
+<p></p>
 
 ---
 ### CXR-ACGAN: Auxiliary Classifier GAN for Chest X-Ray Images Generation
