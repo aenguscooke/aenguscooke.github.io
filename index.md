@@ -32,7 +32,7 @@
    
 <p>The Pobal HP Deprivation Index (which can be downloaded as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
-<p>I have imported theDeprivation Index map (downloaded from <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>) into QGIS to create a data visualisation of where Riverfall's DCC housing schemes are placed on the scale from Affluent to Very Disadvantaged:</p></div>
+<p>I have imported the Index map (downloaded from <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>) into QGIS to create a data visualisation of where Riverfall's DCC housing schemes are placed on the scale from Affluent to Very Disadvantaged:</p></div>
 
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
