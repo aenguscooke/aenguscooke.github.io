@@ -94,7 +94,7 @@ _Key Skills: Copilot, Excel_
 <div style="text-align: justify">
 <p>Using simulated data, I am cross-referencing five risk factors for Riverfall's 21 larger schemes in order to do a multivariate correlation analysis. Housing, Property and Compliance factors are viewed together to get a holistic picture of scheme dysfunction where it occurs. The five risk factors are: Maintenance costs,	Repeat repairs, Tenant complaints, Rent arrears, Outstanding compliance actions.</p>
 
-<p>I am using negative (red) and positive (green) scoring based on the following criteria
+<p>I am using negative (red) and positive (green) scoring based on the following criteria:
 
 <ul>
 <li>Maintenance costs: simulated annual maintenance cost ≥ €1,200 per unit.</li>
