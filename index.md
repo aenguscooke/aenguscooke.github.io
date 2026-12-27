@@ -92,7 +92,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 _Key Skills: Copilot, Excel_
 
 <div style="text-align: justify">
-<p>Using simulated data, I am cross-referencing five risk factors for Riverfall's 21 larger schemes in order to do a multivariate correlation analysis. Housing, Property and Compliance factors are viewed together to get a holistic picture of scheme dysfunction where it occurs. The five risk factors are: Maintenance costs,	Repeat repairs, Tenant complaints, Rent arrears, Outstanding compliance actions.</p>
+<p>Using <a href="csv/Riverfall-AHB-Five-Factor-Risk-Data.csv">simulated data</a>, I am cross-referencing five risk factors for Riverfall's 21 larger schemes in order to do a multivariate correlation analysis. Housing, Property and Compliance factors are viewed together to get a holistic picture of scheme dysfunction where it occurs. The five risk factors are: Maintenance costs,	Repeat repairs, Tenant complaints, Rent arrears, Outstanding compliance actions.</p>
 
 <p>I am using negative (red) and positive (green) scoring based on the following criteria:
 
@@ -105,7 +105,9 @@ _Key Skills: Copilot, Excel_
    </p>
 </div>
 <br>
-<center><img src="images/.png"/></center>
+
+<p>This table give the risk factor scores for Riverfall's larger schemes:</p>
+<center></center>
 <br>
 
 ---
