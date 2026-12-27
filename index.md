@@ -31,9 +31,9 @@
 
 <p>Riverfall's identification of vulnerable tenants is not data-driven as such, as we take a person-centred approach, relying on the discernment and judgement of our Tenancy Sustainment Officer. However data analysis can be helpful and illustrative in identifying patterns of vulnerability and highlighting areas to investigate.</p>
    
-<p>Pobal was established in 1992 by the Irish Government to support communities and local agencies in their work to achieve social inclusion and support community development. The Pobal HP Deprivation Index (which can be downloaded as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
+<p>The Pobal HP Deprivation Index (which can be downloaded as raw data <a href="https://www.pobal.ie/data-library/deprivation-index/">here</a>) uses data from Census 2022, analysing ten measures of an area’s levels of disadvantage including educational attainment and employment status.</p>
 
-<p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes fall in relation to the index. Pobal's Deprivation Index divides DCC's boundaries into Electoral Divisions and uses a graduated scale from Affluent to Very Disadvantaged (Riverfall schemes are in green):</p></div>
+<p>I have imported Pobal's Deprivation Index map, which is available to download on <a href="https://data.pobal.ie/portal/apps/sites/#/pobal-maps">Pobal Maps</a>, into QGIS to create a data visualisation of where tenants in Riverfall's DCC housing schemes are on the scale from Affluent to Very Disadvantaged:</p></div>
 
 <center><a href="images/Pobal-Depriv.png" target="_blank">
    <img src="images/Pobal-Depriv.png" alt="Dublin Map" width="500">
