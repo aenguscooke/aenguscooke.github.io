@@ -74,7 +74,7 @@ In QGIS, I created a map layer of arrears data to combine with the map layer of 
 <p>The five DCC Water Supply Zones have different borders from the five DCC Committee Area Boundaries featured in the maps we've been looking at above:</p>
 <center><a href="images/DCC-WSZ.png" target="_blank">
    <img src="images/DCC-WSZ.png" alt="Dublin Map" width="500">
-</a></center>
+</a></center><p></p>
 
 <p>I created this map layer from CSV data which uses a scale to measure Coliform bacteria exceedances in Irish drinking water samples:</p>
 <center><a href="images/DCC-WSZ-Colif.png" target="_blank">
